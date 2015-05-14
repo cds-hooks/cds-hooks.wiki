@@ -10,8 +10,8 @@ Before calling the CDS Service, the EHR will fill out this template, replacing `
 
 The resulting value is passed along to the CDS Service using the `pre-fetch-data` parameter (see below for a complete example).
 
-**Note:** the response value will be a `Bundle` containing resources (in the case of `read`s), and additional bundles (in the case of `search`es). Yes, this means we have Bundles inside of Bundles (yikes -- but it is the thing we need)!
-
+**Note:** the response value will be a `Bundle` containing resources (in the case of reads), and additional bundles (in the case of searches). Yes, this means we have Bundles inside of Bundles (yikes -- but it is the thing we need)!
+`
 #### Example pre-fetch template
 Here is an example pre-fetch template for a CDS service that wants to know, at call time:
 
