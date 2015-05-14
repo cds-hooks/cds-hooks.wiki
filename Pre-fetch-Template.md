@@ -50,23 +50,23 @@ Here is an example pre-fetch template for a CDS service that wants to know, at c
         "gender": "male",
         "birthDate": "1974-12-25", ...
       }
-    },{
+    }, {
       "resource": {
-          "resourceType": "Bundle",
-          "type": "searchset",
-          "entry": [{
-            "resource": {
-              "resourceType": "Observation",
-              "code": {
-                "coding": [{
-                  "system": "http://loinc.org",
-                  "code": "4548-4",
-                  "display": "Hemoglobin A1c"
-                }]
-              }, ...
-            }
-          }]
-        }
+        "resourceType": "Bundle",
+        "type": "searchset",
+        "entry": [{
+          "resource": {
+            "resourceType": "Observation",
+            "code": {
+              "coding": [{
+                "system": "http://loinc.org",
+                "code": "4548-4",
+                "display": "Hemoglobin A1c"
+              }]
+            }, ...
+          }
+        }]
+      }
     }]
   }
 }
