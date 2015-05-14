@@ -8,7 +8,7 @@ The pre-fetch template is a FHIR Bundle including a list of templated `read` and
 ---------|--------
 |`{{Patient.id}}`|The id of the patient in context|
 
-Before calling the CDS Service, the EHR will fill out this template, replacing `{{Patient.id}}` with the id of the current patient (e.g. `123`) inside of any URL strings, and then execute it as a set of FHIR `read` and `search` operations.
+Before calling the CDS Service, the EHR will fill out this template, replacing `{{Patient.id}}` with the id of the current patient (e.g. `123`) inside of any URL strings. The EHR then executes the operations in the template as a set of FHIR `read` and `search` operations.
 
 The resulting response, which must be rendered in a single page — no "next page" links allowed — is passed along to the CDS Service using the `pre-fetch-data` parameter (see below for a complete example).
 
