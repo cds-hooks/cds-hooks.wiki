@@ -1,4 +1,4 @@
-This specification describes a ["hook"-based](http://en.wikipedia.org/wiki/Hooking) pattern for invoking clinical decision support from within a clinical workflow. It augments the EHR to offer an opportunity for CDS Services to learn about user activity and propose changes or recommendations. The API supports:
+This specification describes a ["hook"-based](http://en.wikipedia.org/wiki/Hooking) pattern for invoking clinical decision support from within a clinical workflow. It augments the EHR to offer an opportunity for CDS Services to learn about in-workflow user activity, collect additional data, and propose actionable recommendations. The API supports:
 
 1. Synchronous, triggered CDS calls that return advice or recommendations
 2. Launching a user-facing app when CDS requires live human interaction 
