@@ -19,8 +19,8 @@ In the scenarios below, we'll talk about hooks in a "SMART EHR" that call out to
 
 We describe APIs in two directions: the CDS Service exposes an API that the EHR consumes, and the EHR exposes an API that the CDS Service consumes. Ahead of time, OAuth 2.0 client registration occurs on both sides:
 
- * EHR registers its JSON Web Key Set URL with the CDS Service, obtaining an `client_id`
- * CDS Service registers its JSON Web Key Set URL with the EHR, obtaining an `client_id`
+ * EHR registers its JSON Web Key Set URL with the CDS Service, obtaining a `client_id`
+ * CDS Service registers its JSON Web Key Set URL with the EHR, obtaining a `client_id`
 
 The CDS Service registers a set of "hooks" with the EHR indicating the conditions under which the EHR should call the CDS Service. For example, the CDS Service might say "please call me in the context of writing new prescriptions," or "in the context of creating new MRI orders." This specification doesn't standardize the hook registration process; different EHR systems may support very different triggering capabilities. But when triggered, these hooks provide a consistent, well-defined behavior that do we specify. To achieve consistency, the EHR must record at least the following details for each registered hook:
 
