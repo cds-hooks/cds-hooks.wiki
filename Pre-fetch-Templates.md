@@ -1,6 +1,8 @@
 ### A performance tweak
 
-If real-world performance were no issue, an EHR could launch a CDS Service *without passing any clinical data* up-front. The CDS Service could then request any data it needed via EHR's REST API. But many CDS services must respond quickly (on the order of a second), and so we provide a performance tweak that allows an app to register a "pre-fetch template" with the EHR ahead of time. The pre-fetch template is a FHIR Bundle including a list of templated `read` and `search` operations to perform, where the following variables are defined:
+If real-world performance were no issue, an EHR could launch a CDS Service *without passing any clinical data* up-front. The CDS Service could then request any data it needed via EHR's REST API. But many CDS services must respond quickly (on the order of a second), and so we provide a performance tweak that allows an app to register a "pre-fetch template" with the EHR ahead of time.
+
+The pre-fetch template is a FHIR Bundle including a list of templated `read` and `search` operations to perform, where the following variables are defined:
 
 |variable|meaning|
 ---------|--------
