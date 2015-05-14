@@ -25,15 +25,15 @@ Here is an example pre-fetch template for a CDS service that wants to know, at c
   "resourceType": "Bundle",
   "type": "transaction",
   "entry": [{
-      "transaction" {
-        "method": "GET",
-        "url": "Patient/{{Patient.id}}"
-      }
+    "transaction" {
+      "method": "GET",
+      "url": "Patient/{{Patient.id}}"
+    }
   },{
-      "transaction" {
-        "method": "GET",
-        "url": "Observation?subject:Patient={{Patient.id}}&code=4548-4"
-      }
+    "transaction" {
+      "method": "GET",
+      "url": "Observation?subject:Patient={{Patient.id}}&code=4548-4"
+    }
   }]
 }
 ```
