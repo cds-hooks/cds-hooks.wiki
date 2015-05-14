@@ -23,7 +23,7 @@ The CDS Service registers a set of "hooks" with the EHR indicating the condition
 1. The CDS Service to call (e.g. "https://medication-decider.example.com")
 2. The conditions under which to call it (e.g. just before completing data entry for a new prescription)
 3. The codified `intent` of the hook (e.g. `evaluate-prescription`)
-4. A template describing what existing clincal data should be passed along with the call  (e.g. patient demographics, current medication list, current allergy list)
+4. A "[pre-fetch template](./Pre-fetch-Template)" describing what existing clincal data should be passed along with the call  (e.g. patient demographics, current medication list, current allergy list)
 
 ## Pre-defined CDS "intents"
 
