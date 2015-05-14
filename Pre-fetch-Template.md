@@ -57,38 +57,38 @@ For example:
         "resourceType": "Bundle",
         "type": "searchset",
         "entry": [{
-        {
-          "resourceType": "Bundle",
-          "type": "searchset",
-          "entry": [
-            {
-              "resource": {
-                 "resourceType": "Observation",
-                 "id": "789",
-                 "code": {
-                   "coding": [
-                     {
-                       "system": "http://loinc.org",
-                       "code": "4548-4",
-                       "display": "Hemoglobin A1c"
-                     }
-                   ]
-                 },
-                 "valueQuantity": {
-                   "value": 6.4,
-                   "units": "%",
-                   "system": "http://unitsofmeasure.org",
-                   "code": "%"
-                 },
-                "status": "final",
-                "reliability": "ok",
-                "subject": {
-                  "reference": "Patient/123"
+          {
+            "resourceType": "Bundle",
+            "type": "searchset",
+            "entry": [
+              {
+                "resource": {
+                  "resourceType": "Observation",
+                  "id": "789",
+                  "code": {
+                    "coding": [
+                      {
+                        "system": "http://loinc.org",
+                        "code": "4548-4",
+                        "display": "Hemoglobin A1c"
+                      }
+                    ]
+                  },
+                  "valueQuantity": {
+                    "value": 6.4,
+                    "units": "%",
+                    "system": "http://unitsofmeasure.org",
+                    "code": "%"
+                  },
+                  "status": "final",
+                  "reliability": "ok",
+                  "subject": {
+                    "reference": "Patient/123"
+                  }
                 }
               }
-            }
-          ]
-        }
+            ]
+          }
         }]
       }
     }]
