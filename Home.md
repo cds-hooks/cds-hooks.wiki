@@ -80,7 +80,75 @@ In response to some internal user-triggered event, the EHR decides to call an ex
 
 So a complete CDS call might look like:
 
-*todo*
+```
+POST /path/to/invoke/cds
+Host: rx-eval.example.org
+Content-type: application/json
+
+{
+  "resourceType": "Parameters",
+  "id": "example",
+  "parameter": [
+    {
+      "name": "launch",
+      "valueString": "b2138e01-755a-4f1f-a746-a115094299e5"
+    }, {
+      "name": "intent",
+      "valueString": "evaluate-prescription"
+    }, {
+      "name": "content",
+      "resource": {
+        "resourceType": "MedicationPrescription",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "310333",
+              "display": "fexofenadine 180 MG Oral Tablet"
+            }
+          ]
+        },
+        "dosageInstruction": [
+          {
+            "text": "1 daily",
+            "scheduledTiming": {
+              "repeat": {
+                "bounds": {
+                  "start": "2015-05-10"
+                },
+                "duration": 1,
+                "durationUnits": "d",
+                "frequency": 1
+              }
+            },
+            "doseQuantity": {
+              "value": 1,
+              "units": "{tablet}",
+              "system": "http://unitsofmeasure.org",
+              "code": "{tablet}"
+            }
+          }
+        ],
+        "dispense": {
+          "numberOfRepeatsAllowed": 1,
+          "quantity": {
+            "value": 90,
+            "units": "{tablet}",
+            "system": "http://unitsofmeasure.org",
+            "code": "{tablet}"
+          },
+          "expectedSupplyDuration": {
+            "value": 90,
+            "units": "days",
+            "system": "http://unitsofmeasure.org",
+            "code": "d"
+          }
+        }
+      }
+    }
+  ]
+}
+```
 
 ## Pre-defined CDS "intents"
 
