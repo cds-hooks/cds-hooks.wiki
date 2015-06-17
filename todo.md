@@ -17,3 +17,5 @@
  * Interactions
  * Allergies
 
+Consider copying UX from Amazon's "Do you want to update your postal address to match USPS format?".
+
