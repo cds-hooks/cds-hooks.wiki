@@ -10,7 +10,7 @@ We describe a set of "intents" to support common functionality out of the box. B
 
 ```
 {
-  "name": "cds-context",
+  "name": "content",
   "resource": {
     "resourceType": "MedicationPrescription",
     "patient": ...
@@ -24,3 +24,12 @@ We describe a set of "intents" to support common functionality out of the box. B
 **Purpose**: Obtain feedback from an external CDS system about a proposed order (e.g. lab test, imaging).
 
 **Contextual data**: The set of proposed medication orders. using the FHIR `DiagnosticOrder` resource. For example, the input parameter
+```
+{
+  "name": "content",
+  "resource": {
+    "resourceType": "DiagnosticOrder",
+    "subject": ...
+  }
+}
+```
