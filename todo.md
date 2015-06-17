@@ -13,7 +13,7 @@
 
 #### Examples:
  * pediatric drug dosing
- * Generic marker status
+ * Genetic marker status
  * Interactions
  * Allergies
 
