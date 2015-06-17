@@ -31,7 +31,7 @@ The CDS Service registers a set of "hooks" with the EHR indicating the condition
 
 ## Calling a service
 
-In response to some internal user-triggered event, the EHR decides to call an external service. We'll take the example of an e-prescribing workflow where the end-user has entered a prescription and the EHR would like to invoke an external CDS service to evaluate the proposed prescription. (For more details about this hook, see the [`evaluate-prescription`](intents) intent.) The EHR prepares a set of input Parameters for the call as follows:
+In response to some internal user-triggered event, the EHR decides to call an external service. We'll take the example of an e-prescribing workflow where the end-user has entered a prescription and the EHR would like to invoke an external CDS service to evaluate the proposed prescription. (For more details about this hook, see the [`evaluate-prescription`](Intents) intent.) The EHR prepares a set of input Parameters for the call as follows:
 
 <table>
 
@@ -45,7 +45,7 @@ In response to some internal user-triggered event, the EHR decides to call an ex
   <td><pre>launch</pre></td>
   <td>1..1</td>
   <td><pre>"valueString": "abc123"</pre></td>
-  <td>The named intent of the CDS call. See [intents](intents) for further details.</td>
+  <td>The named intent of the CDS call. See [Intents](intents) for further details.</td>
 </tr>
 <tr>
   <td><pre>intent</pre></td>
@@ -147,42 +147,5 @@ Content-type: application/json
       }
     }
   ]
-}
-```
-
-## Pre-defined CDS "intents"
-
-We describe a set of "intents" to support common functionality out of the box. But this is not a closed set; anyone can define new intents to address new use cases.
-
-### `evaluate-prescription` intent
-
-**Purpose**: Obtain feedback from an external CDS system about a proposed medication prescription.
-
-**Contextual data**: The set of proposed medication prescriptions. using the FHIR `MedicationPrescription` resource. For example, the input parameter
-
-```
-{
-  "name": "cds-context",
-  "resource": {
-    "resourceType": "MedicationPrescription",
-    "patient": ...
-  }
-}
-```
-
-
-### `evaluate-order` intent
-
-**Purpose**: Obtain feedback from an external CDS system about a proposed order (e.g. lab test, imaging).
-
-**Contextual data**: The set of proposed medication orders. using the FHIR `DiagnosticOrder` resource. For example, the input parameter
-
-```
-{
-  "name": "cds-context",
-  "resource": {
-    "resourceType": "DiagnosticOrder",
-    "subject": ...
-  }
 }
 ```
