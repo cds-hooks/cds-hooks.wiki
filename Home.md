@@ -11,22 +11,24 @@ Technical goals:
 
 ## Core flow
 
-Various user actions within the EHR trigger **CDS hooks**. For example, opening a new patient record triggers a `patient-view` hook. Prescribing a new medication triggers a `medication-prescribe` hook. Signing off on a set of orders triggers an `order-review` hook. When a hook triggers, any CDS services subscribed to that hook are notified. In general, many services will be informed of a single trigger event, and they are expected to provide near-realtime feedback about the triggering event. These services get some basic information about the EHR context (via the `context` parameter of the request) plus whatever services-specific data they need (via the `pre-fetch template` parameter).
+User activity inside the EHR triggers **CDS hooks**. For example, opening a new patient record triggers a `patient-view` hook; prescribing a new medication triggers a `medication-prescribe` hook; and reviewing a set of pending orders triggers an `order-review` hook.
+
+When a hook triggers, any CDS services subscribed to that hook are notified. Many services will be informed of a single trigger event, and their job is to provide near-realtime feedback about the triggering event. These services get some basic information about the EHR context (via the `context` parameter of the hook) plus whatever services-specific data they need (via the `pre-fetch template` parameter).
 
 [[images/overview.png]]
 
 
 ### CDS Cards
 
-The CDS service can return any number of **cards** in response to the hook event. Each card conveys some combination of text (*information cards*), alternative suggestions (*suggestion cards*), and links to outside applications or reference materials (*app link cards*). The user sees these cards embedded in the EHR, and can interact with them as follows:
+The CDS service can return any number of **cards** in response to the hook. Each card conveys some combination of text (*information cards*), alternative suggestions (*suggestion cards*), and links to outside applications or reference materials (*app link cards*). The user sees these cards embedded in the EHR, and can interact with them as follows:
 
-* *information cards*: user simply reads these
-* *suggestion cards*: user may click a button to accept the suggestion, which populates the suggested resource into the EHR UI.
-* *app link  cards*: user may click a link to open an external application. In that external app, the user can provide details, go through a flowchart, or do whatever else is required to help reach an informed decision. When the user has finished, she is returned back to the EHR. At that point, the EHR re-triggers the initial hook.
+* *information cards*: provide text for the user to read.
+* *suggestion cards*: provide a built-in button that the user can click to accept a proposed change. Clicking automatically populates the suggested change into the EHR's UI.
+* *app link  cards*: provide a link to an external application. In that external app, the user can fill in details, step through a flowchart, or do whatever else is required to help reach an informed decision. When the user has finished, flow returns to the EHR. At that point, the EHR re-triggers the initial CDS hook.
 
 ### CDS Decisions
 
-After a user interacts with an external app (via an *app link card*), the CDS service can communicate the user's final decision to the EHR directly, without the need to display an additional card. For example, a user might launch an external hypertension management app, and upon returning to the EHR's prescription page she expects her new blood pressure prescription to "just be there". By returning a *decision* instead of a card, the CDS service can ensure this behavior.
+After a user has interacted with an external app (via an *app link card*), the CDS service has an opportunity to communicate the user's final decision to the EHR directly, without the need to display an additional card. For example, a user might launch an external hypertension management app, and upon returning to the EHR's prescription page she expects her new blood pressure prescription to "just be there". By returning a *decision* **instead of a card**, the CDS service ensures the expected behavior.
 
 
 ## Sequence diagram
