@@ -1,12 +1,11 @@
 A Decision Support Service is invoked from an EHR hook, and has the opportunity to respond with a set of "Cards". Each card conveys:
 
- * `summary`: a text message, <140 characters, to be displayed to the clinician in-workflow
- * `indicator`: a hint to the EHR about the urgency of information in this card. The allowed values are `success`, `info`, `warning`, and `danger` (in increasing order of severity).
- * `link`(s): a set of links, each with a `label` and a `url`.
- * `suggestion`(s): a set of suggested alternatives that a user may want to consider, each with a `label` and an `alternative` (which conveys the alternative as a FHIR resource)
+ * `summary`: text message <140 characters displayed to clinician in-workflow
+ * `indicator`: hint about the rgency of information in this card. Values: `success`, `info`, `warning`, `danger`
+ * `link`: a set of Web links, each with a `label` and a `url`.
+ * `suggestion`: a set of suggested alternatives for the user to consider, each with a `label` and an `alternative`
 
-So for example, we might have the following card suggesting a change to a generic prescription in response to a draft prescription for a brand-name med:
-
+So for example, a draft prescription for a brand-name medication might lead to the following card, which proposed changing it to generic:
 ```
 {
     "resourceType": "Parameters",
