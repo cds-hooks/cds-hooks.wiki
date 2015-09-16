@@ -24,7 +24,7 @@ When a hook triggers, the EHR notifies every CDS service subscribed to that hook
 
 ### CDS Cards
 
-The CDS service can return any number of **cards** in response to the hook. Each card conveys some combination of text (*information cards*), alternative suggestions (*suggestion cards*), and links to outside applications or reference materials (*app link cards*). The user sees these cards embedded in the EHR, and can interact with them as follows:
+Each CDS service can return any number of **cards** in response to the hook. Each card conveys some combination of text (*information cards*), alternative suggestions (*suggestion cards*), and links to outside applications or reference materials (*app link cards*). The user sees these cards embedded in the EHR, and can interact with them as follows:
 
 * *information cards*: provide text for the user to read.
 * *suggestion cards*: provide a built-in button that the user can click to accept a proposed change. Clicking automatically populates the suggested change into the EHR's UI.
