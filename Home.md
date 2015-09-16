@@ -17,17 +17,14 @@ Technical goals:
 
 In the scenarios below, we'll talk about hooks in a "SMART EHR" that call out to a "SMART CDS Service". To keep this concrete, you can imagine a SMART-enabled Cerner or Epic system calling a SMART-enabled CDS service that evaluates proposed medication prescriptions.
 
-We describe APIs in two directions: the CDS Service exposes an API that the EHR consumes, and the EHR exposes an API that the CDS Service consumes. Ahead of time, OAuth 2.0 client registration occurs on both sides:
-
- * EHR registers its JSON Web Key Set URL with the CDS Service, obtaining a `client_id`
- * CDS Service registers its JSON Web Key Set URL with the EHR, obtaining a `client_id`
-
 The CDS Service registers a set of "hooks" with the EHR indicating the conditions under which the EHR should call the CDS Service. For example, the CDS Service might say "please call me in the context of writing new prescriptions," or "in the context of creating new MRI orders." This specification doesn't standardize the hook registration process; different EHR systems may support very different triggering capabilities. But when triggered, these hooks provide a consistent, well-defined behavior that do we specify. To achieve consistency, the EHR must record at least the following details for each registered hook:
 
 1. The CDS Service to call (e.g. "https://medication-decider.example.com")
 2. The conditions under which to call it (e.g. just before completing data entry for a new prescription)
 3. The codified `intent` of the hook (e.g. `evaluate-prescription`)
 4. A "[pre-fetch template](./Prefetch-Templates)" describing what existing clincal data should be passed along with the call  (e.g. patient demographics, current medication list, current allergy list)
+
+For details about the OAuth 2.0 based security model, see [[Security]]
 
 ## Calling a service
 
