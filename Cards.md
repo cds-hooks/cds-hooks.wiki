@@ -1,6 +1,7 @@
 A Decision Support Service is invoked from an EHR hook, and has the opportunity to respond with a set of "Cards". Each card conveys:
 
  * `summary`: text message <140 characters displayed to clinician in-workflow
+ * `source`: human-readable description of who/what generated this card
  * `indicator`: hint about the rgency of information in this card. Values: `success`, `info`, `warning`, `danger`
  * `link`: a set of Web links, each with a `label` and a `url`.
  * `suggestion`: a set of suggested alternatives for the user to consider, each with a `label` and an `alternative`
