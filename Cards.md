@@ -2,8 +2,8 @@ A Decision Support Service is invoked from an EHR hook, and has the opportunity 
 
  * `summary`: a text message, <140 characters, to be displayed to the clinician in-workflow
  * `indicator`: a hint to the EHR about the urgency of information in this card. The allowed values are `success`, `info`, `warning`, and `danger` (in increasing order of severity).
- * `link`s: a set of links, each with a `label` and a `url`.
- * `suggestion`s: a set of suggested alternatives that a user may want to consider, each with a `label` and an `alternative` (which conveys the alternative as a FHIR resource)
+ * `link`(s): a set of links, each with a `label` and a `url`.
+ * `suggestion`(s): a set of suggested alternatives that a user may want to consider, each with a `label` and an `alternative` (which conveys the alternative as a FHIR resource)
 
 So for example, we might have the following card suggesting a change to a generic prescription in response to a draft prescription for a brand-name med:
 
