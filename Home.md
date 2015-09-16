@@ -11,9 +11,9 @@ Technical goals:
 
 ## Core flow
 
-User activity inside the EHR triggers **CDS hooks**. For example:
+User activity inside the EHR causes l **CDS hooks** to trigger.  For example:
 
- * `patient-view` triggers when on opening a new patient record
+ * `patient-view` triggers on opening a new patient record
  * `medication-prescribe` triggers on authoring a new prescription
  * `order-review` triggers on viewing pending orders for approval
 
