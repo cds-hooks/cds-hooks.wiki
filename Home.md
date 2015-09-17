@@ -19,7 +19,7 @@ User activity inside the EHR causes various **CDS hooks** to trigger.  For examp
 
 When a hook triggers, the EHR notifies every CDS service subscribed to that hook. These services must then provide near-real-time feedback about the triggering event. Each service gets some basic common information about the EHR context (via the `context` parameter of the hook) plus whatever service-specific data are required (via the `pre-fetch-template` parameter).
 
-[[images/flow.png]]
+[[images/overview-with-decisions.png]]
 
 
 ### CDS Cards
