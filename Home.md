@@ -1,7 +1,7 @@
 This specification describes a ["hook"-based](http://en.wikipedia.org/wiki/Hooking) pattern for invoking clinical decision support from within a clinical workflow. It augments the EHR to offer an opportunity for CDS Services to learn about in-workflow user activity, collect additional data, and propose actionable recommendations. The API supports:
 
 1. Synchronous, triggered CDS calls that return advice or recommendations
-2. Launching a user-facing app when CDS requires live human interaction 
+2. Launching a user-facing app when CDS requires human interaction 
 3. Long-running, non-modal CDS sessions that observe EHR activity as it occurs
 
 Technical goals:
@@ -17,22 +17,22 @@ User activity inside the EHR causes various **CDS hooks** to trigger.  For examp
  * `medication-prescribe` triggers on authoring a new prescription
  * `order-review` triggers on viewing pending orders for approval
 
-When a hook triggers, the EHR notifies every CDS service subscribed to that hook. These services must then provide near-realtime feedback about the triggering event. Each service gets some basic common information about the EHR context (via the `context` parameter of the hook) plus whatever service-specific data are required (via the `pre-fetch-template` parameter).
+When a hook triggers, the EHR notifies every CDS service subscribed to that hook. These services must then provide near-real-time feedback about the triggering event. Each service gets some basic common information about the EHR context (via the `context` parameter of the hook) plus whatever service-specific data are required (via the `pre-fetch-template` parameter).
 
 [[images/flow.png]]
 
 
 ### CDS Cards
 
-Each CDS service can return any number of **cards** in response to the hook. Each card conveys some combination of text (*information cards*), alternative suggestions (*suggestion cards*), and links to outside applications or reference materials (*app link cards*). The user sees these cards embedded in the EHR, and can interact with them as follows:
+Each CDS service can return any number of **cards** in response to the hook. Each card conveys some combination of text (*information card*), alternative suggestions (*suggestion card*), and links to outside applications or reference materials (*app link card*). A user sees these cards — one or more of each type — embedded in the EHR, and can interact with them as follows:
 
-* *information cards*: provide text for the user to read.
-* *suggestion cards*: provide a built-in button that the user can click to accept a proposed change. Clicking automatically populates the suggested change into the EHR's UI.
-* *app link  cards*: provide a link to an external application. In that external app, the user can fill in details, step through a flowchart, or do whatever else is required to help reach an informed decision. When the user has finished, flow returns to the EHR. At that point, the EHR re-triggers the initial CDS hook.
+* *information card*: provides text for the user to read.
+* *suggestion card*: provides a built-in button that the user can click to accept a proposed change. Clicking automatically populates the suggested change into the EHR's UI.
+* *app link card*: provides a link to an external application where the user can supply details, step through a flowchart, or do anything else required to help reach an informed decision. When the user has finished, flow returns to the EHR. At that point, the EHR re-triggers the initial CDS hook. The re-triggering can result in the same cards or different cards as before, and may also include **decisions** (see below).
 
 ### CDS Decisions
 
-After a user has interacted with an external app (via an *app link card*), the CDS service has an opportunity to communicate the user's final decision to the EHR directly, without the need to display an additional card. For example, a user might launch an external hypertension management app, and upon returning to the EHR's prescription page she expects her new blood pressure prescription to "just be there". By returning a *decision* **instead of a card**, the CDS service ensures the expected behavior.
+After a user has interacted with an external app (via an *app link card*), the CDS service has an opportunity to communicate the user's decision to the EHR directly, without the need to display an additional card. For example, a user might launch an external hypertension management app, and upon returning to the EHR's prescription page she expects her new blood pressure prescription to "just be there". By returning a *decision* **instead of a card**, the CDS service ensures the expected behavior.
 
 
 ## Sequence diagram
@@ -40,20 +40,20 @@ After a user has interacted with an external app (via an *app link card*), the C
 See draft [here](http://www.websequencediagrams.com/cgi-bin/lz=VGl0bGUgRUhSIENhbGxpbmcgYSBDRFMgSG9vawoKRUhSIC0-IEVIUjogVXNlciBFdmVudDpcbmUuZy4gV3JpdGUgUnhcbltpbnZva2VzIGhvb2tdCk5vdGUgb3ZlcgA0BiRjZHMgSW5wdXQgUGFyYW1ldGVycyBpbmNsdWRpbmc6XG4gKiBpbnRlbnQ6IGV2YWx1YXRlLXByZXNjcmlwdGlvbgAdBWxhdW5jaDoge29wYXF1ZSBpZH0ANQVjbwA0B3tGSElSIE1lZGljYXRpb25QADcLACUGcHJlLWZldGNoLWRhdGE6IHtCdW5kbGUgb2YgADcFcmVzb3VyY2VzfQCBcwhDRFMgU2VydmVyOiBQT1NUIC8kY2RzCgoKb3B0IEFkLWhvYwA1BnF1ZXJpZXMKICAgACoLAII1CQCCLAVHRVQgL09ic2VydgCBHAU_Li4uACwFAFoTewBRDHJlc3BvbnNlfQplbmQKAIJVCwCBEwwAgmIFT3V0AIJKHmRpc3BsYXkAgiYIQ29tbXVuAIIqB1JlcXVlc3QAgiQIb3Bvc2FsAII0JHIAMwYtYXBwLQCDHgkAgwkFRmxhZ30KAIF-E0NEUwCBTgkAgkgFV2hlbgCEdgVzZXRzAD8TAIIeCwCDCQ5MAIQTBSBTTUFSVCBBcHAAgnATAIM6DEludGVyYWN0IHdpdGggdXNlclxuKGNvbGxlY3QgZGF0YSwgZXRjKVxuAINGBQCBX4EMAIRKEgCHFAcAhQ8KLmNvbXBsZXRlZAplbmQ&s=qsd)
 ## Setup (out of band)
 
-In the scenarios below, we'll talk about hooks in a "SMART EHR" that call out to a "SMART CDS Service". To keep this concrete, you can imagine a SMART-enabled Cerner or Epic system calling a SMART-enabled CDS service that evaluates proposed medication prescriptions.
+In the scenarios below, we'll talk about hooks in a "SMART EHR" that call out to a "SMART CDS Service". To keep this concrete, you can imagine a SMART-enabled athenahealth, Cerner, Epic system calling a SMART-enabled CDS service that evaluates proposed medication prescriptions.
 
-The CDS Service registers a set of "hooks" with the EHR indicating the conditions under which the EHR should call the CDS Service. For example, the CDS Service might say "please call me in the context of writing new prescriptions," or "in the context of creating new MRI orders." This specification doesn't standardize the hook registration process; different EHR systems may support very different triggering capabilities. But when triggered, these hooks provide a consistent, well-defined behavior that do we specify. To achieve consistency, the EHR must record at least the following details for each registered hook:
+The CDS Service registers a set of "hooks" with the EHR indicating the conditions under which the EHR should call the CDS Service. For example, the CDS Service might say "please call me in the context of writing new prescriptions," or "in the context of opening a new patient record." This specification doesn't standardize the entire hook registration process; different EHR systems may support very different triggering capabilities. But when triggered, these hooks provide a consistent, well-defined behavior that we do specify. To achieve consistency, the EHR must record at least the following details for each registered hook:
 
 1. The CDS Service to call (e.g. "https://medication-decider.example.com")
-2. The conditions under which to call it (e.g. just before completing data entry for a new prescription)
-3. The codified `intent` of the hook (e.g. `evaluate-prescription`)
-4. A "[pre-fetch template](./Prefetch-Templates)" describing what existing clincal data should be passed along with the call  (e.g. patient demographics, current medication list, current allergy list)
+2. The codified `intent` of the hook (e.g. `medication-prescribe`)
+3. A "[pre-fetch template](./Prefetch-Templates)" describing what existing clinical data should be passed along with the call  (e.g. patient demographics, current medication list, current allergy list)
+4. Any special restrictions about when to call it (e.g. only for a certain subset of patients — this part is not standardized, but may be an important performance optimization)
 
 For details about the OAuth 2.0 based security model, see [[Security]]
 
 ## Calling a service
 
-In response to some internal user-triggered event, the EHR decides to call an external service. We'll take the example of an e-prescribing workflow where the end-user has entered a prescription and the EHR would like to invoke an external CDS service to evaluate the proposed prescription. (For more details about this hook, see the [`evaluate-prescription`](Intents) intent.) The EHR prepares a set of input Parameters for the call as follows:
+In response to some internal user-triggered event, the EHR calls an external service. We'll take the example of an e-prescribing workflow where the end-user has entered a prescription and the EHR would like to invoke an external CDS service to evaluate the proposed prescription. (For more details about this hook, see the [`evaluate-prescription`](Intents) intent.) The EHR prepares a set of input Parameters for the call as follows:
 
 <table>
 
