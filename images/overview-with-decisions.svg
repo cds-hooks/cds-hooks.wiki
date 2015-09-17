@@ -17,9 +17,9 @@
    version="1.1"
    inkscape:version="0.48.5 r10040"
    sodipodi:docname="overview-with-decisions.svg"
-   inkscape:export-filename="/home/jmandel/smart/cds-hooks/wiki/images/overview.png"
-   inkscape:export-xdpi="61.419998"
-   inkscape:export-ydpi="61.419998">
+   inkscape:export-filename="/home/jmandel/smart/cds-hooks/wiki/images/overview-with-decisions.png"
+   inkscape:export-xdpi="44.740002"
+   inkscape:export-ydpi="44.740002">
   <defs
      id="defs4">
     <marker
@@ -393,7 +393,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title />
+        <dc:title></dc:title>
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -1178,10 +1178,10 @@
          x="352.97894"
          y="-128.07048"
          style="font-size:90.62617493px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:start;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:Ubuntu Mono"
-         id="tspan3822">  add: ...,</tspan><tspan
+         id="tspan3822">  create: ...,</tspan><tspan
          sodipodi:role="line"
          x="352.97894"
-         y="-37.444298"
+         y="-37.444305"
          style="font-size:90.62617493px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:start;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:Ubuntu Mono"
          id="tspan3795">}]</tspan></text>
     <text
