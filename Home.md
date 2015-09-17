@@ -11,13 +11,13 @@ Technical goals:
 
 ## Core flow
 
-User activity inside the EHR causes various **CDS hooks** to trigger.  For example:
+User activity inside the EHR triggers various **CDS hooks**.  For example:
 
- * `patient-view` triggers on opening a new patient record
- * `medication-prescribe` triggers on authoring a new prescription
- * `order-review` triggers on viewing pending orders for approval
+ * `patient-view` when opening a new patient record
+ * `medication-prescribe` on authoring a new prescription
+ * `order-review` on viewing pending orders for approval
 
-When a hook triggers, the EHR notifies every CDS service subscribed to that hook. These services must then provide near-real-time feedback about the triggering event. Each service gets some basic common information about the EHR context (via the `context` parameter of the hook) plus whatever service-specific data are required (via the `pre-fetch-template` parameter).
+On triggering a hook, the EHR notifies every CDS service subscribed to that hook. These services must then provide near-real-time feedback about the triggering event. Each service gets some basic common information about the EHR context (via the `context` parameter of the hook) plus whatever service-specific data are required (via the `pre-fetch-template` parameter).
 
 [[images/overview-with-decisions.png]]
 
