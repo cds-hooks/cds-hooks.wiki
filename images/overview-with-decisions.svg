@@ -18,8 +18,8 @@
    inkscape:version="0.48.5 r10040"
    sodipodi:docname="overview-with-decisions.svg"
    inkscape:export-filename="/home/jmandel/smart/cds-hooks/wiki/images/overview-with-decisions.png"
-   inkscape:export-xdpi="44.740002"
-   inkscape:export-ydpi="44.740002">
+   inkscape:export-xdpi="51.080002"
+   inkscape:export-ydpi="51.080002">
   <defs
      id="defs4">
     <marker
@@ -373,7 +373,7 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="0.35355339"
-     inkscape:cx="676.20433"
+     inkscape:cx="148.70267"
      inkscape:cy="1397.5877"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
@@ -384,7 +384,8 @@
      inkscape:window-y="0"
      inkscape:window-maximized="0"
      showborder="false"
-     showguides="false" />
+     showguides="true"
+     inkscape:guide-bbox="true" />
   <metadata
      id="metadata7">
     <rdf:RDF>
@@ -393,7 +394,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title />
+        <dc:title></dc:title>
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -724,7 +725,7 @@
     </g>
     <g
        id="g5230-9"
-       transform="matrix(0.77765901,0,0,0.77765901,1616.205,124.43084)">
+       transform="matrix(0.77765901,0,0,0.77765901,1573.7786,246.05321)">
       <circle
          sodipodi:ry="88.821541"
          sodipodi:rx="88.821541"
@@ -753,19 +754,19 @@
        sodipodi:linespacing="100%"
        id="text5490-6"
        y="-1419.5878"
-       x="1364.4442"
+       x="1251.3071"
        style="font-size:100px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:'Ubuntu Mono, Normal'"
        xml:space="preserve"><tspan
          y="-1419.5878"
-         x="1364.4442"
+         x="1251.3071"
          sodipodi:role="line"
          style="font-size:100px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-indent:0;text-align:start;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:'Ubuntu Mono, Italic'"
-         id="tspan24768">CDS cards</tspan><tspan
+         id="tspan24768">CDS Decisions</tspan><tspan
          y="-1319.5878"
-         x="1364.4442"
+         x="1251.3071"
          sodipodi:role="line"
          style="font-size:100px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:start;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:'Ubuntu Mono, Italic'"
-         id="tspan3447">(displayed in EHR)</tspan></text>
+         id="tspan3447">(automatically applied)</tspan></text>
     <path
        style="font-size:medium;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:start;text-decoration:none;line-height:normal;letter-spacing:normal;word-spacing:normal;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;baseline-shift:baseline;color:#000000;fill:#d14533;fill-opacity:1;fill-rule:evenodd;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:sans-serif"
        d="m -141.9375,-1272.125 0,30 1227.7327,0 0,95.9375 -24.3438,-0.031 39.8438,101.875 39.9375,-101.7812 -25.4375,-0.031 0,-95.9688 1180.5873,0 0,95.9375 -24.3438,-0.031 39.8438,101.875 39.9375,-101.7812 -25.4375,-0.031 0,-125.9688 c -384.2768,-0.042 -2080.26357,0 -2468.32,0 z m -771.40625,1822.75 -39.96875,101.8125 25.46875,0 0,308.28125 30,0 0,0.0312 3228.00745,0 0,-2.375 0,-440.34375 -30,0 0,412.71875 -1177.8373,0 0,-412.875 -30,0 0,412.71875 -299.7014,0 0,0.15625 -1690.46875,0 c 0.1976,-147.38623 0,-131.24573 0,-278.28125 L -873.5,652.5 z"
@@ -991,7 +992,7 @@
     </g>
     <g
        id="g5230-7"
-       transform="matrix(0.77765901,0,0,0.77765901,2587.5746,124.43084)">
+       transform="matrix(0.77765901,0,0,0.77765901,3136.2895,246.05321)">
       <circle
          sodipodi:ry="88.821541"
          sodipodi:rx="88.821541"
@@ -1032,25 +1033,20 @@
          id="flowPara39339" /></flowRoot>    <text
        xml:space="preserve"
        style="font-size:100px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:'Ubuntu Mono, Normal'"
-       x="1055.6473"
-       y="-1419.5878"
+       x="1007.5641"
+       y="-1413.9309"
        id="text5490-6-6"
        sodipodi:linespacing="100%"><tspan
          id="tspan3223"
          style="font-size:100px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:Ubuntu Mono"
          sodipodi:role="line"
-         x="1055.6473"
-         y="-1419.5878">CDS Decisions</tspan><tspan
-         style="font-size:100px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:Ubuntu Mono"
-         sodipodi:role="line"
-         x="1055.6473"
-         y="-1319.5878"
-         id="tspan3442">(applied automatically)</tspan><tspan
+         x="1007.5641"
+         y="-1413.9309">CDS Cards</tspan><tspan
          id="tspan3268"
          style="font-size:100px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:Ubuntu Mono"
          sodipodi:role="line"
-         x="1055.6473"
-         y="-1219.5878" /></text>
+         x="1007.5641"
+         y="-1313.9309">(displayed in EHR)</tspan></text>
     <g
        id="g3240"
        transform="translate(-1254.886,-83.254356)">
@@ -1110,17 +1106,17 @@
     <flowRoot
        xml:space="preserve"
        id="flowRoot3449"
-       style="font-size:48px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Ubuntu Mono;-inkscape-font-specification:Ubuntu Mono"
-       transform="matrix(5.4527264,0,0,5.4527264,-3597.7541,8321.6948)"><flowRegion
+       style="font-size:48px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Arial;-inkscape-font-specification:Arial Bold"
+       transform="matrix(3.0382772,0,0,3.0382772,-1569.98,4034.0623)"><flowRegion
          id="flowRegion3451"><rect
            id="rect3453"
            width="119.65556"
            height="119.65556"
            x="869.33423"
            y="-1816.9292"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu Mono;-inkscape-font-specification:Ubuntu Mono" /></flowRegion><flowPara
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:Arial;-inkscape-font-specification:Arial Bold" /></flowRegion><flowPara
          id="flowPara3455"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu Mono;-inkscape-font-specification:Ubuntu Mono">&amp;</flowPara></flowRoot>    <path
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Norasi;-inkscape-font-specification:Norasi">&amp;</flowPara></flowRoot>    <path
        style="font-size:medium;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:start;text-decoration:none;line-height:normal;letter-spacing:normal;word-spacing:normal;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;baseline-shift:baseline;color:#000000;fill:#d14533;fill-opacity:1;fill-rule:evenodd;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:sans-serif"
        d="m -908.75325,-562.14575 -39.9687,101.8125 25.4687,0 0,351.78791 30,0 0,-351.75661 24.3437,0.0312 z"
        id="path33666-4"
