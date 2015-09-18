@@ -372,7 +372,7 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="0.37115681"
+     inkscape:zoom="0.35355339"
      inkscape:cx="676.20433"
      inkscape:cy="1397.5877"
      inkscape:document-units="px"
@@ -393,7 +393,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title></dc:title>
+        <dc:title />
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -723,62 +723,6 @@
       </g>
     </g>
     <g
-       id="g3572"
-       transform="translate(213.74888,20.683315)">
-      <text
-         xml:space="preserve"
-         style="font-size:73.83874512px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:'Ubuntu Mono, Normal'"
-         x="2257.3411"
-         y="-1041.0413"
-         id="text5490"
-         sodipodi:linespacing="100%"><tspan
-           id="tspan5505"
-           style="font-size:73.83874512px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:125%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:'Ubuntu Mono, Normal'"
-           sodipodi:role="line"
-           x="2257.3411"
-           y="-1041.0413" /><tspan
-           id="tspan33821"
-           style="font-size:100px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:'Ubuntu Mono, Normal'"
-           sodipodi:role="line"
-           x="2257.3411"
-           y="-942.35052">information <tspan
-   style="font-weight:normal"
-   id="tspan3894">card</tspan></tspan></text>
-      <g
-         transform="matrix(1.2674546,0,0,1.2674546,1395.1138,-1376.8431)"
-         id="g5492">
-        <g
-           id="g5486">
-          <rect
-             style="color:#000000;fill:#d9762c;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
-             id="rect5153"
-             width="850.2196"
-             height="226.63353"
-             x="-174.59196"
-             y="369.3194"
-             rx="0"
-             ry="43.633663" />
-          <text
-             sodipodi:linespacing="100%"
-             id="text5145-2"
-             y="467.90665"
-             x="250.52568"
-             style="font-size:71.50249481px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:center;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:middle;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu;-inkscape-font-specification:'Ubuntu, Normal'"
-             xml:space="preserve"><tspan
-               style="font-size:71.50250244px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:center;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:middle;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu;-inkscape-font-specification:Ubuntu"
-               y="467.90665"
-               x="250.52567"
-               id="tspan5147-5"
-               sodipodi:role="line">$200 per month</tspan><tspan
-               style="font-size:71.50250244px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:center;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:middle;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu;-inkscape-font-specification:Ubuntu"
-               y="539.40918"
-               x="250.52568"
-               sodipodi:role="line"
-               id="tspan5389">(patient pays $30)</tspan></text>
-        </g>
-      </g>
-    </g>
-    <g
        id="g5230-9"
        transform="matrix(0.77765901,0,0,0.77765901,1616.205,124.43084)">
       <circle
@@ -824,164 +768,226 @@
          id="tspan3447">(displayed in EHR)</tspan></text>
     <path
        style="font-size:medium;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:start;text-decoration:none;line-height:normal;letter-spacing:normal;word-spacing:normal;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;baseline-shift:baseline;color:#000000;fill:#d14533;fill-opacity:1;fill-rule:evenodd;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:sans-serif"
-       d="M -141.9375 -1272.125 L -141.9375 -1242.125 L 955.6875 -1242.125 L 955.6875 -1146.1875 L 931.34375 -1146.2188 L 971.1875 -1044.3438 L 1011.125 -1146.125 L 985.6875 -1146.1562 L 985.6875 -1242.125 L 2372.75 -1242.125 L 2372.75 -1146.1875 L 2348.4062 -1146.2188 L 2388.25 -1044.3438 L 2428.1875 -1146.125 L 2402.75 -1146.1562 L 2402.75 -1272.125 C 2018.4732 -1272.167 246.11893 -1272.125 -141.9375 -1272.125 z M -913.34375 550.625 L -953.3125 652.4375 L -927.84375 652.4375 L -927.84375 960.71875 L -897.84375 960.71875 L -897.84375 960.75 L 2406.5312 960.75 L 2406.5312 958.375 L 2406.5312 604.03125 L 2376.5312 604.03125 L 2376.5312 930.75 L 992.21875 930.75 L 992.21875 603.875 L 962.21875 603.875 L 962.21875 930.59375 L 792.625 930.59375 L 792.625 930.75 L -897.84375 930.75 C -897.64615 783.36377 -897.84375 799.50427 -897.84375 652.46875 L -873.5 652.5 L -913.34375 550.625 z "
+       d="m -141.9375,-1272.125 0,30 1227.7327,0 0,95.9375 -24.3438,-0.031 39.8438,101.875 39.9375,-101.7812 -25.4375,-0.031 0,-95.9688 1180.5873,0 0,95.9375 -24.3438,-0.031 39.8438,101.875 39.9375,-101.7812 -25.4375,-0.031 0,-125.9688 c -384.2768,-0.042 -2080.26357,0 -2468.32,0 z m -771.40625,1822.75 -39.96875,101.8125 25.46875,0 0,308.28125 30,0 0,0.0312 3228.00745,0 0,-2.375 0,-440.34375 -30,0 0,412.71875 -1177.8373,0 0,-412.875 -30,0 0,412.71875 -299.7014,0 0,0.15625 -1690.46875,0 c 0.1976,-147.38623 0,-131.24573 0,-278.28125 L -873.5,652.5 z"
        transform="translate(-4.9229925e-6,0)"
-       id="path33666" />
+       id="path33666"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="ccccccccccccccccccccccccccccccccccccccc" />
     <g
-       id="g3583"
-       transform="translate(213.74888,22.565235)">
+       id="g3183"
+       transform="translate(-1282.4768,-43.108465)">
       <g
-         id="g5500"
-         transform="matrix(1.2674546,0,0,1.2674546,-878.27027,-361.79093)">
-        <rect
-           transform="translate(1644.5283,359.61431)"
-           style="color:#000000;fill:#d9762c;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
-           id="rect3534"
-           width="850.2196"
-           height="226.63353"
-           x="-14.090361"
-           y="-361.88129"
-           rx="0"
-           ry="43.633663" />
+         transform="translate(213.74888,20.683315)"
+         id="g3572">
         <text
-           xml:space="preserve"
-           style="font-size:71.50249481px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:center;text-decoration:none;line-height:125%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:middle;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu;-inkscape-font-specification:'Ubuntu, Normal'"
-           x="2055.5557"
-           y="89.594322"
-           id="text3536"
-           sodipodi:linespacing="125%"><tspan
-             id="tspan3540"
-             sodipodi:role="line"
-             x="2055.5557"
-             y="89.594322"
-             style="font-size:71.50250244px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:center;text-decoration:none;line-height:125%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:middle;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu;-inkscape-font-specification:'Ubuntu, Normal'">Try HCTZ as first-line</tspan></text>
-        <rect
-           style="color:#000000;fill:#f6e0b0;fill-opacity:1;fill-rule:nonzero;stroke:#72500c;stroke-width:5.52288055;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
-           id="rect3534-6"
-           width="555.03436"
-           height="89.252785"
-           x="1768.9417"
-           y="114.76098"
-           rx="23.946512"
-           ry="23.946512" />
-        <text
-           sodipodi:linespacing="125%"
-           id="text3536-5"
-           y="183.36832"
-           x="2046.2189"
-           style="font-size:62.94210052px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:center;text-decoration:none;line-height:125%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:middle;baseline-shift:baseline;color:#000000;fill:#d14533;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu;-inkscape-font-specification:'Ubuntu, Normal'"
+           sodipodi:linespacing="100%"
+           id="text5490"
+           y="-1041.0413"
+           x="2257.3411"
+           style="font-size:73.83874512px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:'Ubuntu Mono, Normal'"
            xml:space="preserve"><tspan
-             style="font-size:62.94210815px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-indent:0;text-align:center;text-decoration:none;line-height:125%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:middle;baseline-shift:baseline;color:#000000;fill:#d14533;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu;-inkscape-font-specification:'Ubuntu, Normal'"
-             y="183.36832"
-             x="2046.2189"
+             y="-1041.0413"
+             x="2257.3411"
              sodipodi:role="line"
-             id="tspan3540-7">Switch to HCTZ</tspan></text>
-      </g>
-      <text
-         xml:space="preserve"
-         style="font-size:73.83874512px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:'Ubuntu Mono, Normal'"
-         x="2271.7505"
-         y="-512.45795"
-         id="text5490-9"
-         sodipodi:linespacing="100%"><tspan
-           id="tspan5505-3"
-           style="font-size:73.83874512px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:125%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:'Ubuntu Mono, Normal'"
-           sodipodi:role="line"
-           x="2271.7505"
-           y="-512.45795" /><tspan
-           id="tspan33821-5"
-           style="font-size:100px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:'Ubuntu Mono, Normal'"
-           sodipodi:role="line"
-           x="2271.7505"
-           y="-413.76721">suggestion <tspan
-   style="font-weight:normal"
-   id="tspan3892">card</tspan></tspan></text>
-    </g>
-    <g
-       id="g3595"
-       transform="translate(213.74888,29.618013)">
-      <g
-         transform="matrix(1.2674546,0,0,1.2674546,-1693.5909,-221.39981)"
-         id="g5571">
-        <rect
-           ry="43.633663"
-           rx="0"
-           y="316.79147"
-           x="2274.0178"
-           height="226.63353"
-           width="850.2196"
-           id="rect4604"
-           style="color:#000000;fill:#d9762c;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+             style="font-size:73.83874512px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:125%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:'Ubuntu Mono, Normal'"
+             id="tspan5505" /><tspan
+             y="-942.35052"
+             x="2257.3411"
+             sodipodi:role="line"
+             style="font-size:100px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:'Ubuntu Mono, Normal'"
+             id="tspan33821">information <tspan
+   id="tspan3894"
+   style="font-weight:normal">card</tspan></tspan></text>
         <g
-           id="g3150"
-           transform="translate(0,-12.623727)">
+           id="g5492"
+           transform="matrix(1.2674546,0,0,1.2674546,1395.1138,-1376.8431)">
           <g
-             id="g3157">
-            <g
-               id="g3163" />
-          </g>
-          <g
-             id="g3184"
-             transform="translate(0,5.9645063)">
+             id="g5486">
+            <rect
+               ry="43.633663"
+               rx="0"
+               y="369.3194"
+               x="-174.59196"
+               height="226.63353"
+               width="850.2196"
+               id="rect5153"
+               style="color:#000000;fill:#d9762c;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
             <text
-               sodipodi:linespacing="125%"
-               id="text4606"
-               y="407.07483"
-               x="2699.1355"
-               style="font-size:71.50249481px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:center;text-decoration:none;line-height:125%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:middle;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu;-inkscape-font-specification:'Ubuntu, Normal'"
                xml:space="preserve"
-               transform="translate(2.6011059e-5,12.623729)"><tspan
-                 style="font-size:71.50250244px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:center;text-decoration:none;line-height:125%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:middle;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu;-inkscape-font-specification:'Ubuntu, Normal'"
-                 y="407.07483"
-                 x="2699.1355"
+               style="font-size:71.50249481px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:center;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:middle;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu;-inkscape-font-specification:'Ubuntu, Normal'"
+               x="250.52568"
+               y="467.90665"
+               id="text5145-2"
+               sodipodi:linespacing="100%"><tspan
                  sodipodi:role="line"
-                 id="tspan4608">Managing hypertension?</tspan></text>
+                 id="tspan5147-5"
+                 x="250.52567"
+                 y="467.90665"
+                 style="font-size:71.50250244px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:center;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:middle;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu;-inkscape-font-specification:Ubuntu">$200 per month</tspan><tspan
+                 id="tspan5389"
+                 sodipodi:role="line"
+                 x="250.52568"
+                 y="539.40918"
+                 style="font-size:71.50250244px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:center;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:middle;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu;-inkscape-font-specification:Ubuntu">(patient pays $30)</tspan></text>
+          </g>
+        </g>
+      </g>
+      <g
+         transform="translate(213.74888,22.565235)"
+         id="g3583">
+        <g
+           transform="matrix(1.2674546,0,0,1.2674546,-878.27027,-361.79093)"
+           id="g5500">
+          <rect
+             ry="43.633663"
+             rx="0"
+             y="-361.88129"
+             x="-14.090361"
+             height="226.63353"
+             width="850.2196"
+             id="rect3534"
+             style="color:#000000;fill:#d9762c;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+             transform="translate(1644.5283,359.61431)" />
+          <text
+             sodipodi:linespacing="125%"
+             id="text3536"
+             y="89.594322"
+             x="2055.5557"
+             style="font-size:71.50249481px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:center;text-decoration:none;line-height:125%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:middle;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu;-inkscape-font-specification:'Ubuntu, Normal'"
+             xml:space="preserve"><tspan
+               style="font-size:71.50250244px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:center;text-decoration:none;line-height:125%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:middle;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu;-inkscape-font-specification:'Ubuntu, Normal'"
+               y="89.594322"
+               x="2055.5557"
+               sodipodi:role="line"
+               id="tspan3540">Try HCTZ as first-line</tspan></text>
+          <rect
+             ry="23.946512"
+             rx="23.946512"
+             y="114.76098"
+             x="1768.9417"
+             height="89.252785"
+             width="555.03436"
+             id="rect3534-6"
+             style="color:#000000;fill:#f6e0b0;fill-opacity:1;fill-rule:nonzero;stroke:#72500c;stroke-width:5.52288055;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+          <text
+             xml:space="preserve"
+             style="font-size:62.94210052px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:center;text-decoration:none;line-height:125%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:middle;baseline-shift:baseline;color:#000000;fill:#d14533;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu;-inkscape-font-specification:'Ubuntu, Normal'"
+             x="2046.2189"
+             y="183.36832"
+             id="text3536-5"
+             sodipodi:linespacing="125%"><tspan
+               id="tspan3540-7"
+               sodipodi:role="line"
+               x="2046.2189"
+               y="183.36832"
+               style="font-size:62.94210815px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-indent:0;text-align:center;text-decoration:none;line-height:125%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:middle;baseline-shift:baseline;color:#000000;fill:#d14533;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu;-inkscape-font-specification:'Ubuntu, Normal'">Switch to HCTZ</tspan></text>
+        </g>
+        <text
+           sodipodi:linespacing="100%"
+           id="text5490-9"
+           y="-512.45795"
+           x="2271.7505"
+           style="font-size:73.83874512px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:'Ubuntu Mono, Normal'"
+           xml:space="preserve"><tspan
+             y="-512.45795"
+             x="2271.7505"
+             sodipodi:role="line"
+             style="font-size:73.83874512px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:125%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:'Ubuntu Mono, Normal'"
+             id="tspan5505-3" /><tspan
+             y="-413.76721"
+             x="2271.7505"
+             sodipodi:role="line"
+             style="font-size:100px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:'Ubuntu Mono, Normal'"
+             id="tspan33821-5">suggestion <tspan
+   id="tspan3892"
+   style="font-weight:normal">card</tspan></tspan></text>
+      </g>
+      <g
+         transform="translate(213.74888,29.618013)"
+         id="g3595">
+        <g
+           id="g5571"
+           transform="matrix(1.2674546,0,0,1.2674546,-1693.5909,-221.39981)">
+          <rect
+             style="color:#000000;fill:#d9762c;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+             id="rect4604"
+             width="850.2196"
+             height="226.63353"
+             x="2274.0178"
+             y="316.79147"
+             rx="0"
+             ry="43.633663" />
+          <g
+             transform="translate(0,-12.623727)"
+             id="g3150">
             <g
-               id="g3176">
+               id="g3157">
               <g
-                 id="g3171">
-                <text
-                   xml:space="preserve"
-                   style="font-size:71.50249481px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:center;text-decoration:none;line-height:125%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:middle;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu;-inkscape-font-specification:'Ubuntu, Normal'"
-                   x="2695.5056"
-                   y="501.61191"
-                   id="text4626"
-                   sodipodi:linespacing="125%"
-                   transform="translate(2.6011059e-5,2.1972269e-6)"><tspan
-                     id="tspan4628"
-                     sodipodi:role="line"
-                     x="2695.5056"
+                 id="g3163" />
+            </g>
+            <g
+               transform="translate(0,5.9645063)"
+               id="g3184">
+              <text
+                 transform="translate(2.6011059e-5,12.623729)"
+                 xml:space="preserve"
+                 style="font-size:71.50249481px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:center;text-decoration:none;line-height:125%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:middle;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu;-inkscape-font-specification:'Ubuntu, Normal'"
+                 x="2699.1355"
+                 y="407.07483"
+                 id="text4606"
+                 sodipodi:linespacing="125%"><tspan
+                   id="tspan4608"
+                   sodipodi:role="line"
+                   x="2699.1355"
+                   y="407.07483"
+                   style="font-size:71.50250244px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:center;text-decoration:none;line-height:125%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:middle;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu;-inkscape-font-specification:'Ubuntu, Normal'">Managing hypertension?</tspan></text>
+              <g
+                 id="g3176">
+                <g
+                   id="g3171">
+                  <text
+                     transform="translate(2.6011059e-5,2.1972269e-6)"
+                     sodipodi:linespacing="125%"
+                     id="text4626"
                      y="501.61191"
-                     style="font-size:71.50250244px;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:center;text-decoration:none;line-height:125%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:middle;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu;-inkscape-font-specification:'Ubuntu, Normal'">Launch JNC 8 Rx Pro</tspan></text>
-                <path
-                   inkscape:connector-curvature="0"
-                   id="path4637"
-                   d="m 2371.0675,511.24753 656.1202,0"
-                   style="color:#000000;fill:none;stroke:#f7e5d5;stroke-width:5.61728334;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
+                     x="2695.5056"
+                     style="font-size:71.50249481px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:center;text-decoration:none;line-height:125%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:middle;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu;-inkscape-font-specification:'Ubuntu, Normal'"
+                     xml:space="preserve"><tspan
+                       style="font-size:71.50250244px;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:center;text-decoration:none;line-height:125%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:middle;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu;-inkscape-font-specification:'Ubuntu, Normal'"
+                       y="501.61191"
+                       x="2695.5056"
+                       sodipodi:role="line"
+                       id="tspan4628">Launch JNC 8 Rx Pro</tspan></text>
+                  <path
+                     style="color:#000000;fill:none;stroke:#f7e5d5;stroke-width:5.61728334;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+                     d="m 2371.0675,511.24753 656.1202,0"
+                     id="path4637"
+                     inkscape:connector-curvature="0" />
+                </g>
               </g>
             </g>
           </g>
         </g>
+        <text
+           sodipodi:linespacing="100%"
+           id="text5490-0"
+           y="32.625263"
+           x="2267.5381"
+           style="font-size:73.83874512px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:'Ubuntu Mono, Normal'"
+           xml:space="preserve"><tspan
+             y="32.625263"
+             x="2267.5381"
+             sodipodi:role="line"
+             style="font-size:73.83874512px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:125%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:'Ubuntu Mono, Normal'"
+             id="tspan5505-8" /><tspan
+             y="131.31599"
+             x="2267.5381"
+             sodipodi:role="line"
+             style="font-size:100px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:'Ubuntu Mono, Normal'"
+             id="tspan33821-1">app link <tspan
+   id="tspan3890"
+   style="font-weight:normal">card</tspan></tspan></text>
       </g>
-      <text
-         xml:space="preserve"
-         style="font-size:73.83874512px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:'Ubuntu Mono, Normal'"
-         x="2267.5381"
-         y="32.625263"
-         id="text5490-0"
-         sodipodi:linespacing="100%"><tspan
-           id="tspan5505-8"
-           style="font-size:73.83874512px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:125%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:'Ubuntu Mono, Normal'"
-           sodipodi:role="line"
-           x="2267.5381"
-           y="32.625263" /><tspan
-           id="tspan33821-1"
-           style="font-size:100px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:'Ubuntu Mono, Normal'"
-           sodipodi:role="line"
-           x="2267.5381"
-           y="131.31599">app link <tspan
-   style="font-weight:normal"
-   id="tspan3890">card</tspan></tspan></text>
     </g>
     <g
        id="g5230-7"
@@ -1010,30 +1016,6 @@
            id="tspan5016-6"
            sodipodi:role="line">3</tspan></text>
     </g>
-    <text
-       sodipodi:linespacing="100%"
-       id="text5490-6-2"
-       y="687.38232"
-       x="2314.9341"
-       style="font-size:100px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:'Ubuntu Mono, Normal'"
-       xml:space="preserve"><tspan
-         y="687.38232"
-         x="2314.9341"
-         sodipodi:role="line"
-         style="font-size:100px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:Ubuntu Mono"
-         id="tspan24768-3">User reads,</tspan><tspan
-         y="787.38232"
-         x="2314.9341"
-         sodipodi:role="line"
-         style="font-size:100px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:Ubuntu Mono"
-         id="tspan39093">runs apps,</tspan><tspan
-         y="887.38232"
-         x="2314.9341"
-         sodipodi:role="line"
-         style="font-size:100px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:Ubuntu Mono"
-         id="tspan39083">and <tspan
-   style="font-weight:bold"
-   id="tspan3440">decides</tspan>.</tspan></text>
     <flowRoot
        xml:space="preserve"
        id="flowRoot39333"
@@ -1070,32 +1052,60 @@
          x="1055.6473"
          y="-1219.5878" /></text>
     <g
-       id="g3778"
-       transform="translate(1655.5834,1715.0434)">
-      <circle
-         sodipodi:ry="88.821541"
-         sodipodi:rx="88.821541"
-         sodipodi:cy="-2193.3521"
-         sodipodi:cx="-1462.8572"
-         d="m -1374.0356,-2193.3521 c 0,49.0548 -39.7668,88.8216 -88.8216,88.8216 -49.0548,0 -88.8215,-39.7668 -88.8215,-88.8216 0,-49.0547 39.7667,-88.8215 88.8215,-88.8215 49.0548,0 88.8216,39.7668 88.8216,88.8215 z"
-         r="88.821541"
-         cy="-2193.3521"
-         cx="-1462.8572"
-         id="path5018-4-2"
-         style="color:#000000;fill:#642860;fill-opacity:1;fill-rule:nonzero;stroke:#4a1d47;stroke-width:2.26077175px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
-         transform="matrix(0.77765901,0,0,0.77765901,1105.141,733.98285)" />
+       id="g3240"
+       transform="translate(-1254.886,-83.254356)">
       <text
-         sodipodi:linespacing="125%"
-         id="text5014-8-5"
-         y="-914.23816"
-         x="-35.902264"
-         style="font-size:167.90135193px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:center;text-decoration:none;line-height:125%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:middle;baseline-shift:baseline;color:#000000;fill:#63a6be;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu;-inkscape-font-specification:'Ubuntu, Normal'"
-         xml:space="preserve"><tspan
+         xml:space="preserve"
+         style="font-size:100px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:'Ubuntu Mono, Normal'"
+         x="2314.9341"
+         y="687.38232"
+         id="text5490-6-2"
+         sodipodi:linespacing="100%"><tspan
+           id="tspan24768-3"
+           style="font-size:100px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:Ubuntu Mono"
+           sodipodi:role="line"
+           x="2314.9341"
+           y="687.38232">User reads,</tspan><tspan
+           id="tspan39093"
+           style="font-size:100px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:Ubuntu Mono"
+           sodipodi:role="line"
+           x="2314.9341"
+           y="787.38232">runs apps,</tspan><tspan
+           id="tspan39083"
+           style="font-size:100px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:Ubuntu Mono"
+           sodipodi:role="line"
+           x="2314.9341"
+           y="887.38232">and <tspan
+   id="tspan3440"
+   style="font-weight:bold">decides</tspan>.</tspan></text>
+      <g
+         transform="translate(1655.5834,1715.0434)"
+         id="g3778">
+        <circle
+           transform="matrix(0.77765901,0,0,0.77765901,1105.141,733.98285)"
+           style="color:#000000;fill:#642860;fill-opacity:1;fill-rule:nonzero;stroke:#4a1d47;stroke-width:2.26077175px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+           id="path5018-4-2"
+           cx="-1462.8572"
+           cy="-2193.3521"
+           r="88.821541"
+           d="m -1374.0356,-2193.3521 c 0,49.0548 -39.7668,88.8216 -88.8216,88.8216 -49.0548,0 -88.8215,-39.7668 -88.8215,-88.8216 0,-49.0547 39.7667,-88.8215 88.8215,-88.8215 49.0548,0 88.8216,39.7668 88.8216,88.8215 z"
+           sodipodi:cx="-1462.8572"
+           sodipodi:cy="-2193.3521"
+           sodipodi:rx="88.821541"
+           sodipodi:ry="88.821541" />
+        <text
+           xml:space="preserve"
            style="font-size:167.90135193px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:center;text-decoration:none;line-height:125%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:middle;baseline-shift:baseline;color:#000000;fill:#63a6be;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu;-inkscape-font-specification:'Ubuntu, Normal'"
-           y="-914.23816"
            x="-35.902264"
-           id="tspan5016-6-6"
-           sodipodi:role="line">4</tspan></text>
+           y="-914.23816"
+           id="text5014-8-5"
+           sodipodi:linespacing="125%"><tspan
+             sodipodi:role="line"
+             id="tspan5016-6-6"
+             x="-35.902264"
+             y="-914.23816"
+             style="font-size:167.90135193px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:center;text-decoration:none;line-height:125%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:middle;baseline-shift:baseline;color:#000000;fill:#63a6be;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu;-inkscape-font-specification:'Ubuntu, Normal'">4</tspan></text>
+      </g>
     </g>
     <flowRoot
        xml:space="preserve"
@@ -1116,86 +1126,78 @@
        id="path33666-4"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cccccccc" />
-    <text
-       sodipodi:linespacing="100%"
-       id="text5490-65"
-       y="-1022.8434"
-       x="1064.6282"
-       style="font-size:73.83874512px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:'Ubuntu Mono, Normal'"
-       xml:space="preserve"><tspan
+    <g
+       id="g3226"
+       transform="translate(1331.9581,-43.108465)">
+      <text
+         xml:space="preserve"
+         style="font-size:73.83874512px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:'Ubuntu Mono, Normal'"
+         x="1064.6282"
          y="-1022.8434"
-         x="1064.6282"
-         sodipodi:role="line"
-         style="font-size:73.83874512px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:125%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:'Ubuntu Mono, Normal'"
-         id="tspan5505-0" /><tspan
-         y="-924.15265"
-         x="1064.6282"
-         sodipodi:role="line"
-         style="font-size:100px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:'Ubuntu Mono, Normal'"
-         id="tspan33821-4">decision</tspan></text>
-    <rect
-       ry="267.71262"
-       rx="0"
-       y="-892.83124"
-       x="288.40643"
-       height="1390.501"
-       width="775.80621"
-       id="rect5153-6"
-       style="color:#000000;fill:#d9762c;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
-    <text
-       xml:space="preserve"
-       style="font-size:90.6261673px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:center;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:middle;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu;-inkscape-font-specification:'Ubuntu, Normal'"
-       x="352.97894"
-       y="-581.20135"
-       id="text5145-2-8"
-       sodipodi:linespacing="100%"><tspan
-         sodipodi:role="line"
-         x="352.97894"
+         id="text5490-65"
+         sodipodi:linespacing="100%"><tspan
+           id="tspan5505-0"
+           style="font-size:73.83874512px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:125%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:'Ubuntu Mono, Normal'"
+           sodipodi:role="line"
+           x="1064.6282"
+           y="-1022.8434" /><tspan
+           id="tspan33821-4"
+           style="font-size:100px;font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;text-indent:0;text-align:end;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:end;baseline-shift:baseline;color:#000000;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:'Ubuntu Mono, Normal'"
+           sodipodi:role="line"
+           x="1064.6282"
+           y="-924.15265">decision</tspan></text>
+      <rect
+         style="color:#000000;fill:#d9762c;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
+         id="rect5153-6"
+         width="775.80621"
+         height="1390.501"
+         x="288.40643"
+         y="-892.83124"
+         rx="0"
+         ry="267.71262" />
+      <text
+         sodipodi:linespacing="100%"
+         id="text5145-2-8"
          y="-581.20135"
-         style="font-size:90.62617493px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:start;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:Ubuntu Mono"
-         id="tspan3961" /><tspan
-         sodipodi:role="line"
          x="352.97894"
-         y="-490.57516"
-         style="font-size:90.62617493px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:start;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:Ubuntu Mono"
-         id="tspan3963" /><tspan
-         sodipodi:role="line"
-         x="352.97894"
-         y="-399.94901"
-         style="font-size:90.62617493px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:start;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:Ubuntu Mono"
-         id="tspan3939" /><tspan
-         sodipodi:role="line"
-         x="352.97894"
-         y="-309.32281"
-         style="font-size:90.62617493px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:start;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:Ubuntu Mono"
-         id="tspan3941">[{</tspan><tspan
-         sodipodi:role="line"
-         x="352.97894"
-         y="-218.69666"
-         style="font-size:90.62617493px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:start;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:Ubuntu Mono"
-         id="tspan3797">  delete: ...,</tspan><tspan
-         sodipodi:role="line"
-         x="352.97894"
-         y="-128.07048"
-         style="font-size:90.62617493px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:start;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:Ubuntu Mono"
-         id="tspan3822">  create: ...,</tspan><tspan
-         sodipodi:role="line"
-         x="352.97894"
-         y="-37.444305"
-         style="font-size:90.62617493px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:start;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:Ubuntu Mono"
-         id="tspan3795">}]</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-size:48px;font-style:normal;font-variant:normal;font-weight:500;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:NYIrvinEMAC;-inkscape-font-specification:NYIrvinEMAC Medium"
-       x="2866.7129"
-       y="-119.64917"
-       id="text3947"
-       sodipodi:linespacing="125%"
-       transform="translate(-4.9229925e-6,0)"><tspan
-         sodipodi:role="line"
-         id="tspan3949"
-         x="2866.7129"
-         y="-119.64917">t</tspan></text>
+         style="font-size:90.6261673px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:center;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:middle;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu;-inkscape-font-specification:'Ubuntu, Normal'"
+         xml:space="preserve"><tspan
+           id="tspan3961"
+           style="font-size:90.62617493px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:start;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:Ubuntu Mono"
+           y="-581.20135"
+           x="352.97894"
+           sodipodi:role="line" /><tspan
+           id="tspan3963"
+           style="font-size:90.62617493px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:start;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:Ubuntu Mono"
+           y="-490.57516"
+           x="352.97894"
+           sodipodi:role="line" /><tspan
+           id="tspan3939"
+           style="font-size:90.62617493px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:start;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:Ubuntu Mono"
+           y="-399.94901"
+           x="352.97894"
+           sodipodi:role="line" /><tspan
+           id="tspan3941"
+           style="font-size:90.62617493px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:start;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:Ubuntu Mono"
+           y="-309.32281"
+           x="352.97894"
+           sodipodi:role="line">[{</tspan><tspan
+           id="tspan3797"
+           style="font-size:90.62617493px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:start;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:Ubuntu Mono"
+           y="-218.69666"
+           x="352.97894"
+           sodipodi:role="line">  delete: ...,</tspan><tspan
+           id="tspan3822"
+           style="font-size:90.62617493px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:start;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:Ubuntu Mono"
+           y="-128.07048"
+           x="352.97894"
+           sodipodi:role="line">  create: ...,</tspan><tspan
+           id="tspan3795"
+           style="font-size:90.62617493px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-indent:0;text-align:start;text-decoration:none;line-height:100%;letter-spacing:0px;word-spacing:0px;text-transform:none;direction:ltr;block-progression:tb;writing-mode:lr-tb;text-anchor:start;baseline-shift:baseline;color:#000000;fill:#f7e5d5;fill-opacity:1;fill-rule:nonzero;stroke:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate;font-family:Ubuntu Mono;-inkscape-font-specification:Ubuntu Mono"
+           y="-37.444305"
+           x="352.97894"
+           sodipodi:role="line">}]</tspan></text>
+    </g>
   </g>
   <g
      inkscape:groupmode="layer"
