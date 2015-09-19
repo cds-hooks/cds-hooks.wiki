@@ -34,6 +34,8 @@ The CDS Hook operation includes the following input fields:
 }
 ```
 
+(Note: the condensed representation above is shown for readability; when packed into a JSON structure for transmission, the fields will appear in a FHIR Parameters resource as `name`, `value[x]`, and `resource` fields. See [[example|Example]].)
+
 `sessionId`: an opaque string, with enough entropy to be non-guessable,
 representing the current user's EHR session. The same `sessionId` should be
 used for all requests that occur within this session, allowing an external
@@ -103,6 +105,8 @@ The CDS Hook operation includes the following input fields:
   }
 }
 ```
+
+(Note: the condensed representation above is shown for readability; when packed into a JSON structure for transmission, the fields will appear in a FHIR Parameters resource as `name`, `value[x]`, and `resource` fields. See [[example|Example]].)
 
 `card`: grouping structure representing a CDS result to be displayed to the
 user. Cards can provide a combination of information (for reading), suggested
