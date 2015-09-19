@@ -156,7 +156,7 @@ might render this as the underlined text of a clickable link).
 may be a "deep link" with context embedded in path segments, query parameters,
 or a hash. In general this URL should embed enough context for the app to
 determine the `sessionId`, `activityId`, and `redirect` url upon downstream
-launch (because none of these values are explicitly apended by the EHR).
+launch (because none of these values will be appended by the EHR).
 
 `decision` grouping structure representing a decision to be applied directly to
 the user session. Note that a CDS service may only return a `decision` after
