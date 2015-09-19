@@ -62,7 +62,7 @@ initial request, to avoid requiring the EHR to embed any structured content in
 app launch links. This helps support an important "degenerate" use case for app
 link cards: pointing to static content. See below for details.)
 
-`context`: the activity-specific contextual data that an external service
+`context`: the activity-specific contextual data (see [[Activity]]) that an external service
 needs. (For exampe, with the `order-review` activity this will include
 MedicationOrder and  Diagnostic resources, among others)
 
