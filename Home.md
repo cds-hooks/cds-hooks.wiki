@@ -1,4 +1,4 @@
-User activity inside the EHR triggers various **CDS hooks**.  For example:
+User activity inside the EHR triggers **CDS hooks** in real-time.  For example:
 
  * `patient-view` when opening a new patient record
  * `medication-prescribe` on authoring a new prescription
