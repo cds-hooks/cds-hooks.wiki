@@ -92,7 +92,8 @@ consistent, well-defined behavior that we do specify.
 For consistency, the EHR must record at least the following details for each
 registered hook:
 
-1. The CDS Service URL to to invoke (e.g.  "https://medication-decider.example.com/$cds-hook")
+1. The CDS Service URL to to invoke  
+e.g.  "https://medication-decider.example.com/$cds-hook"
 
 2. The codified `activity` of the hook (e.g. `medication-prescribe`)
 
