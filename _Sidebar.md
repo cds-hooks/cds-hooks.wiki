@@ -1,6 +1,5 @@
 ## Overview
 [[Intro to CDS Hooks|Home]]  
-[[Background and Goals]]
 
 ## Technical Details
 [[CDS Hook Operation]] (`$cds-hook`)  
