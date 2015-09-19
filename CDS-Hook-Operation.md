@@ -13,7 +13,7 @@ carries  contextual data including the set of orders being reviewed on-screen
 by the user (including resources of type, MedicationOrder, DiagnosticOrder,
 DeviceUseRequest, ReferralRequest, and ProcedureRequest).
 
-The CDS service responds with a set of CDS Cards and a set of CDS Decisions.
+The CDS service responds with a set of **CDS Cards** and a set of **CDS Decisions**.
 
 ## Example
 
@@ -43,14 +43,14 @@ service to associate requests and maintain session state if desired.
 representing the current user's activity within the EHR session. The same
 `activityId` should be used for all requests that occur within a single
 activity (e.g. prescribing a single medication). This allows an external
-serviec to associate requests with activity state, which is necessary to
-support a sequence of:
+service to associate requests with activity state, which is necessary to
+support the following app-centric decision sequence:
 
-  1. return an *app link card*
-  2. interact with user via the app
-  3. return a *decision* representing what the user chose
+  1. return an *app link card* (1st CDS invocation with `activityId`)
+  2. interact with user via the app (after user clicks link)
+  3. return a *decision* representing what the user chose (2nd CDS invocation with `activityId`)
 
-`activity`: the [Activity] the user is performing in the EHR, and for which
+`activity`: the [[Activity]] the user is performing in the EHR, and for which
 this hook was triggered (e.g.  `patient-view`)
 
 `redirect` the URL where an external app should send the user upon
