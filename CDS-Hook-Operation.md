@@ -1,14 +1,14 @@
 ## Overview
 
-The CDS Hook operation is the core API request for CDS Hooks. It represents a
-call out from the EHR, in the context of a user session, and in the context of
+The CDS Hook operation is the core API request for CDS Hooks. It represents an outbound
+call from the EHR, in the context of a user session, and in the context of
 a *specific activity* within that user sesssion (e.g. opening a patient record;
 prescribing a new med; or reviewing orders before signing them).
 
-These specific activities are cataloged as [[Intents]], and each intent carries
-some specific contextual data. For example, the `medication-prescribe` intent
+These specific activities are cataloged as [[Activity|Activities]], and each activity carries
+some specific contextual data. For example, the `medication-prescribe` activity
 carries contextual data including the MedicationOrder that the user is
-currently authoring as its contextual data; and the `order-review` intent
+currently authoring as its contextual data; and the `order-review` activity
 carries  contextual data including the set of orders being reviewed on-screen
 by the user (including resources of type, MedicationOrder, DiagnosticOrder,
 DeviceUseRequest, ReferralRequest, and ProcedureRequest).
@@ -127,7 +127,7 @@ user requests additional detail).
 `card.suggestion`: grouping structure for *suggestion cards* that allow a user
 to apply a well-specified set of changes in the context of the current activity
 (e.g.  changing the dose of the medication currently being prescribed, for the
-`medication-prescribe` intent)
+`medication-prescribe` activity)
 
 `card.suggestion.label`: human-readable label to display for this suggestion
 (e.g. the EHR might render this as the text on a button tied to this
