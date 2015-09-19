@@ -124,8 +124,8 @@ display decisions such as sort order or coloring.
 `card.detail`: optional Markdown snipped to display (typically only if the
 user requests additional detail).
 
-`card.suggestion`: grouping structure for *suggestion cards* that allow a user
-to apply a well-specified set of changes in the context of the current activity
+`card.suggestion`: grouping structure for *suggestion cards* that allow a service
+to suggest (and a user to accept) a set of changes in the context of the current activity
 (e.g.  changing the dose of the medication currently being prescribed, for the
 `medication-prescribe` activity)
 
