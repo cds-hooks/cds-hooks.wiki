@@ -61,9 +61,9 @@ returning to the EHR's prescription page she expects her new blood pressure
 prescription to "just be there". By returning a decision **instead of a card**,
 the CDS service achieves this expected behavior. *Note:* In order to return a
 decision after a user interaction, the CDS service must maintain state
-associated with the request's `launch` identifier; when the EHR invokes the
-`$cds-hook` operation for a second time with the same `launch`, the service can
-respond with decision(s) as well as cards.
+associated with the request's `activityId` (see [[CDS Hook Operation]]);
+when the EHR invokes the `$cds-hook` operation for a second time with the same
+`activityId`, the service can respond with decision(s) as well as cards.
 
 ## Full definition
 
