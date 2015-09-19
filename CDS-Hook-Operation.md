@@ -90,7 +90,7 @@ The CDS Hook operation includes the following input fields:
       create:             0..* resource,
       delete:             0..* valueString
     }
-    link      :           0..*
+    link:                 0..*
     {
       label:              0..1 valueString,
       url:                0..* valueUri
