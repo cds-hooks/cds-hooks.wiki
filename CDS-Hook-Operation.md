@@ -48,9 +48,10 @@ activity (e.g. prescribing a single medication). This allows an external
 service to associate requests with activity state, which is necessary to
 support the following app-centric decision sequence:
 
-  1. return *app link card* (1st CDS invocation with `activityId`)
+  1. return *app link card* (on 1st invocation)
   2. interact with user via app (after user clicks link)
-  3. return *decision* representing user's choice (2nd CDS invocation with `activityId`)
+  3. (flow returns to EHR)
+  4. return *decision* with user's choice (on 2nd invocation)
 
 `activity`: the [[Activity]] the user is performing in the EHR, and for which
 this hook was triggered (e.g.  `patient-view`)
