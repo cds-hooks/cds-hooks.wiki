@@ -67,7 +67,7 @@ needs. (For exampe, with the `order-review` activity this will include
 MedicationOrder and  Diagnostic resources, among others)
 
 `preFetchData`: as a performance tweak, the EHR may pass along data according
-to the service's [Prefetch-Template]. This helps provide the service with all
+to the service's [[Prefetch-Template]]. This helps provide the service with all
 the data it needs to efficiently compute a set of recommendations. (Note that
 in the absence of `preFetchData`, an external service can always execute FHIR
 REST API calls against the EHR server to obtain additional data ad-hoc.)
