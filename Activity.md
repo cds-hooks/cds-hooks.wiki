@@ -1,7 +1,7 @@
 ## Pre-defined CDS "activities"
 
 We describe a set of "activities" to support common use cases out of the box.
-But this is not a closed set; anyone can define new activities to address new use.
+But **this is not a closed set**; anyone can define new activities to address new use
 cases.
 
 ### `medication-prescribe` activity
