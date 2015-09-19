@@ -10,7 +10,7 @@ some specific contextual data. For example, the `medication-prescribe` activity
 carries contextual data including the MedicationOrder that the user is
 currently authoring; and the `order-review` activity
 carries  contextual data including the set of orders being reviewed on-screen
-by the user (including resources of type, MedicationOrder, DiagnosticOrder,
+by the user (including resources of type MedicationOrder, DiagnosticOrder,
 DeviceUseRequest, ReferralRequest, and ProcedureRequest).
 
 The CDS service responds with a set of **CDS Cards** and a set of **CDS Decisions**.
