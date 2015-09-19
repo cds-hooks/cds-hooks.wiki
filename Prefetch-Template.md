@@ -21,7 +21,7 @@ The resulting response, which must be rendered in a single page — no "next pag
 Here is an example pre-fetch template for a CDS service that wants to know, at call time:
 
  * Patient demographics
- * Hemoglobin A1c readings for this patient
+ * Most recent Hemoglobin A1c reading for this patient
 
 ```
 {
@@ -35,7 +35,7 @@ Here is an example pre-fetch template for a CDS service that wants to know, at c
   },{
     "transaction" {
       "method": "GET",
-      "url": "Observation?subject:Patient={{Patient.id}}&code=4548-4&_count=1"
+      "url": "Observation?subject:Patient={{Patient.id}}&code=4548-4&_count=1&sort:sac=date"
     }
   }]
 }
