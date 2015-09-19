@@ -1,6 +1,8 @@
 ### A performance tweak
 
-If real-world performance were no issue, an EHR could launch a CDS Service *without passing any clinical data* up-front. The CDS Service could then request any data it needed via the EHR's REST API. But many CDS services must respond quickly (on the order of a second), and so we provide a performance tweak that allows an app to register a "pre-fetch template" with the EHR ahead of time.
+If real-world performance were no issue, an EHR could launch a CDS Service passing only *context* data, and *without passing any additional clinical data* up-front. The CDS Service could then request any data it needed via the EHR's FHIR REST API.
+
+But CDS services must respond quickly (on the order of 500 ms), and so we provide a performance tweak that allows an app to register a "pre-fetch template" with the EHR ahead of time.
 
 The pre-fetch template is a FHIR Bundle including a list of templated `read` and `search` operations to perform, where the following variables are defined:
 
@@ -9,7 +11,7 @@ The pre-fetch template is a FHIR Bundle including a list of templated `read` and
 |`{{Patient.id}}`|The id of the patient in context for this session|
 |`{{Practitioner.id}}`|The id of the practitioner in context for this session|
 
-Before calling the CDS Service, the EHR will fill out this template, replacing `{{Patient.id}}` with the id of the current patient (e.g. `123`) inside of any URL strings. The EHR then executes the operations in the template as a set of FHIR `read` and `search` operations.
+Before calling the CDS Service, the EHR will fill out this template, replacing `{{Patient.id}}` with the id of the current patient (e.g. `123`) inside of any URL strings. The EHR then executes the requests in the template as a set of FHIR `read` and `search` operations (exactly as though they had been submitted to the server's "transaction" endpoint as a FHIR batch-type bundle).
 
 The resulting response, which must be rendered in a single page — no "next page" links allowed — is passed along to the CDS Service using the `pre-fetch-data` parameter (see below for a complete example).
 
@@ -24,7 +26,7 @@ Here is an example pre-fetch template for a CDS service that wants to know, at c
 ```
 {
   "resourceType": "Bundle",
-  "type": "transaction",
+  "type": "batch",
   "entry": [{
     "transaction" {
       "method": "GET",
@@ -33,7 +35,7 @@ Here is an example pre-fetch template for a CDS service that wants to know, at c
   },{
     "transaction" {
       "method": "GET",
-      "url": "Observation?subject:Patient={{Patient.id}}&code=4548-4"
+      "url": "Observation?subject:Patient={{Patient.id}}&code=4548-4&_count=1"
     }
   }]
 }
