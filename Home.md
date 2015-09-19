@@ -13,7 +13,7 @@ Design goals:
 * CDS process that enables end-to-end UX integration with the EHR
 * Solve one important CDS problem with the simplest possible approach
 * Build on open standards (leveraging vendor investment in SMART on FHIR)
-* Enable tweaks for real-world performance without changing developers' mental model
+* Enable  real-world performance tweaks without changing developers' mental model
 
 ## Building block
 
