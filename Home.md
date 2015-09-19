@@ -67,8 +67,7 @@ when the EHR invokes the `$cds-hook` operation for a second time with the same
 
 ## Full definition
 
-For full details about the operation including inputs, outputs, and examples,
-see [[CDS Hook Operation]].
+For details about the operation (inputs, outputs, and examples): [[CDS Hook Operation]].
 
 ## Sequence diagram
 
