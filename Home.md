@@ -1,5 +1,3 @@
-## Core flow
-
 User activity inside the EHR triggers various **CDS hooks**.  For example:
 
  * `patient-view` when opening a new patient record
