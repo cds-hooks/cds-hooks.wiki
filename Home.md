@@ -26,8 +26,8 @@ User activity inside the EHR triggers **CDS hooks** in real-time.  For example:
  * `medication-prescribe` on authoring a new prescription
  * `order-review` on viewing pending orders for approval
 
-On triggering a hook, the EHR invokes the [`$cds-hook` operation](./CDS Hook Operation) to notify every CDS service registered for that
-hook. These services must then provide near-real-time feedback about the
+When an activity occurs, the EHR notifies every CDS service registered for that
+activity, by invoking the [`$cds-hook` operation](./CDS Hook Operation). These services must then CDS Hooksprovide near-real-time feedback about the
 triggering event. Each service gets some basic common information about the EHR
 context (via the `context` parameter of the hook) plus whatever
 service-specific data are required (via the `pre-fetch-template` parameter).
