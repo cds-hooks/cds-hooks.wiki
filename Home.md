@@ -31,7 +31,8 @@ hook. These services must then provide near-real-time feedback about the
 triggering event. Each service gets some basic common information about the EHR
 context (via the `context` parameter of the hook) plus whatever
 service-specific data are required (via the `pre-fetch-template` parameter).
-
+  
+  
 [[images/overview-with-decisions.png]]
 
 
