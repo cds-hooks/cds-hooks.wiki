@@ -1,25 +1,3 @@
-This specification describes a
-["hook"-based](http://en.wikipedia.org/wiki/Hooking) pattern for invoking
-decision support from within a clinical workflow. It augments the EHR
-to offer an opportunity for CDS Services to learn about in-workflow user
-activity, collect additional data, and propose actionable recommendations. The
-API supports:
-
-1. Synchronous, triggered CDS calls that return advice or recommendations
-2. Launching a user-facing app when CDS requires human interaction
-3. Long-running, non-modal CDS sessions that observe EHR activity in progress
-
-Design goals:
-* CDS process that enables end-to-end UX integration with the EHR
-* Solve one important CDS problem with the simplest possible approach
-* Build on open standards (leveraging vendor investment in SMART on FHIR)
-* Enable  real-world performance tweaks without changing developers' mental model
-
-## Building block
-
-This specification defines a FHIR Operation called `$cds-hook`. For full details
-about the operation including inputs, outputs, and examples, see [[CDS Hook Operation]].
-
 ## Core flow
 
 User activity inside the EHR triggers various **CDS hooks**.  For example:
@@ -28,7 +6,7 @@ User activity inside the EHR triggers various **CDS hooks**.  For example:
  * `medication-prescribe` on authoring a new prescription
  * `order-review` on viewing pending orders for approval
 
-On triggering a hook, the EHR notifies every CDS service subscribed to that
+On triggering a hook, the EHR invokes the [`$cds-hook` operation](./CDS Hook Operation) to notify every CDS service registered for that
 hook. These services must then provide near-real-time feedback about the
 triggering event. Each service gets some basic common information about the EHR
 context (via the `context` parameter of the hook) plus whatever
