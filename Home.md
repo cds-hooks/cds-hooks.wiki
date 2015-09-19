@@ -48,7 +48,7 @@ materials (*app link card*). A user sees these cards — one or more of each typ
 * *information card*: provides text for the user to read.
 
 * *suggestion card*: provides a built-in button that the user can click to accept a proposed change. Clicking automatically populates the suggested change into the EHR's UI.
-* *app link card*: provides a link to an external application where the user can supply details, step through a flowchart, or do anything else required to help reach an informed decision. When the user has finished, flow returns to the EHR. At that point, the EHR re-triggers the initial CDS hook. The re-triggering can result in the same cards or different cards as before, and may also include **decisions** (see below).
+* *app link card*: provides a link to an external application where the user can supply details, step through a flowchart, or do anything else required to help reach an informed decision. When the user has finished, flow returns to the EHR. At that point, the **EHR re-triggers the initial CDS hook**. The re-triggering may result in different cards, and may also include **decisions** (see below).
 
 ### CDS Decisions
 
