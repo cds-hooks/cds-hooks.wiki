@@ -11,7 +11,7 @@ API supports:
 2. Launching a user-facing app when CDS requires human interaction
 3. Long-running, non-modal CDS sessions that observe EHR activity in progress
 
-## Design goals:
+## Design goals
 
 * CDS process that enables end-to-end UX integration with the EHR
 * Solve one important CDS problem with the simplest possible approach
