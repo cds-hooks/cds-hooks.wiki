@@ -5,7 +5,7 @@ call from the EHR, in the context of a user session, and in the context of
 a *specific activity* within that user sesssion (e.g. opening a patient record;
 prescribing a new med; or reviewing orders before signing them).
 
-These specific activities are cataloged as [[Activity|Activities]], and each activity carries
+These specific activities are cataloged as [[Activities|Activity]], and each activity carries
 some specific contextual data. For example, the `medication-prescribe` activity
 carries contextual data including the MedicationOrder that the user is
 currently authoring as its contextual data; and the `order-review` activity
