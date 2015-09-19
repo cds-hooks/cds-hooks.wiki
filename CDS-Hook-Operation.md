@@ -8,7 +8,7 @@ prescribing a new med; or reviewing orders before signing them).
 These specific activities (cataloged [[here|Activity]]) each carry
 some specific contextual data. For example, the `medication-prescribe` activity
 carries contextual data including the MedicationOrder that the user is
-currently authoring as its contextual data; and the `order-review` activity
+currently authoring; and the `order-review` activity
 carries  contextual data including the set of orders being reviewed on-screen
 by the user (including resources of type, MedicationOrder, DiagnosticOrder,
 DeviceUseRequest, ReferralRequest, and ProcedureRequest).
