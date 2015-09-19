@@ -18,6 +18,8 @@ API supports:
 * Build on open standards (leveraging vendor investment in SMART on FHIR)
 * Enable  real-world performance tweaks without changing developers' mental model
 
+## How it works
+
 User activity inside the EHR triggers **CDS hooks** in real-time.  For example:
 
  * `patient-view` when opening a new patient record
