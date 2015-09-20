@@ -51,17 +51,16 @@ materials (*app link card*). A user sees these cards — one or more of each typ
 ### CDS Decisions
 
 In addition to cards, a CDS service may also return **decisions** — but only
-after a user has interacted with an external app via an *app link card*.
-Returning a decision allows the the CDS service to communicate the user's
-decision to the EHR, without the need to display an additional card.  For
-example, a user might launch an external hypertension management app, and upon
+after a user has interacted with the service via an *app link card*.
+Returning a decision allows the the CDS service to communicate the user's choices  to the EHR without displaying an additional card.  For
+example, a user might launch a hypertension management app, and upon
 returning to the EHR's prescription page she expects her new blood pressure
-prescription to "just be there". By returning a decision **instead of a card**,
-the CDS service achieves this expected behavior. *Note:* In order to return a
+prescription to "just be there". By returning a decision *instead of a card*,
+the CDS service achieves this expected behavior. (*Note:* In order to return a
 decision after a user interaction, the CDS service must maintain state
-associated with the request's `activityId` (see [[CDS Hook Operation]]);
+associated with the request's [`activityId`](./CDS Hook Operation);
 when the EHR invokes the `$cds-hook` operation for a second time with the same
-`activityId`, the service can respond with decision(s) as well as cards.
+`activityId`, the service can respond with decision as well as cards.
 
 ## Full definition
 
