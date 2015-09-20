@@ -126,8 +126,7 @@ conveys. Allowed values, in order of increasing urgency, are: `success`,
 `info`, `warning`, `danger`. The EHR can use this fields to help make UI
 display decisions such as sort order or coloring.
 
-**`card.detail`** optional Markdown snipped to display (typically only if the
-user requests additional detail).
+**`card.detail`** optional detailed information to display, represented in Markdown. (Typically these details are only presented if the user clicks a button link like "more details...".)
 
 **`card.suggestion`** grouping structure for *suggestion cards* that allow a service
 to suggest (and a user to accept) a set of changes in the context of the current activity
