@@ -8,7 +8,7 @@ activity, collect additional data, and propose actionable recommendations. The
 API supports:
 
 1. Synchronous, triggered CDS calls that return advice or recommendations
-2. Launching a user-facing app when CDS requires human interaction
+2. Launching a user-facing SMART app when CDS requires human interaction
 3. Long-running, non-modal CDS sessions that observe EHR activity in progress
 
 ## Design goals
@@ -39,14 +39,14 @@ service-specific data are required (via the `pre-fetch-template` parameter).
 
 Each CDS service can return any number of **cards** in response to the hook.
 Cards convey some combination of text (*information card*), alternative
-suggestions (*suggestion card*), and links to outside applications or reference
+suggestions (*suggestion card*), and links to apps or reference
 materials (*app link card*). A user sees these cards — one or more of each type
 — embedded in the EHR, and can interact with them as follows:
 
 * *information card*: provides text for the user to read.
 
 * *suggestion card*: provides a built-in button that the user can click to accept a proposed change. Clicking automatically populates the suggested change into the EHR's UI.
-* *app link card*: provides a link to an external application where the user can supply details, step through a flowchart, or do anything else required to help reach an informed decision. When the user has finished, flow returns to the EHR. At that point, the **EHR re-triggers the initial CDS hook**. The re-triggering may result in different cards, and may also include **decisions** (see below).
+* *app link card*: provides a link to a SMART app where the user can supply details, step through a flowchart, or do anything else required to help reach an informed decision. When the user has finished, flow returns to the EHR. At that point, the **EHR re-triggers the initial CDS hook**. The re-triggering may result in different cards, and may also include **decisions** (see below).
 
 ### CDS Decisions
 
