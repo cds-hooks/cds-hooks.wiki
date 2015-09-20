@@ -38,7 +38,7 @@ service-specific data are required (via the `pre-fetch-template` parameter).
 ### CDS Cards
 
 Each CDS service can return any number of **cards** in response to the hook.
-Each card conveys some combination of text (*information card*), alternative
+Cards convey some combination of text (*information card*), alternative
 suggestions (*suggestion card*), and links to outside applications or reference
 materials (*app link card*). A user sees these cards — one or more of each type
 — embedded in the EHR, and can interact with them as follows:
