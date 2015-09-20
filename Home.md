@@ -56,11 +56,11 @@ Returning a decision allows the the CDS service to communicate the user's choice
 example, a user might launch a hypertension management app, and upon
 returning to the EHR's prescription page she expects her new blood pressure
 prescription to "just be there". By returning a decision *instead of a card*,
-the CDS service achieves this expected behavior. (*Note:* In order to return a
+the CDS service achieves this expected behavior. (*Note:* To return a
 decision after a user interaction, the CDS service must maintain state
 associated with the request's [`activityId`](./CDS Hook Operation);
 when the EHR invokes the `$cds-hook` operation for a second time with the same
-`activityId`, the service can respond with decision as well as cards.
+`activityId`, the service can respond with decisions on as well as cards.)
 
 ## Full definition
 
