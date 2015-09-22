@@ -45,7 +45,7 @@ ReferralRequest, and ProcedureRequest
 ### `patient-view` activity
 
 **Purpose**: Inform an external CDS service that the user has just opened a new
-patinet record and is viewing a summary screen or "face sheet", and elicit
+patient record and is viewing a summary screen or "face sheet", and elicit
 feedback about this patient.
 
 **Contextual data**: The current patient, using the Patient resource.
