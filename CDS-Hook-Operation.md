@@ -137,9 +137,9 @@ to suggest (and a user to accept) a set of changes in the context of the current
 (e.g. the EHR might render this as the text on a button tied to this
 suggestion).
 
-**`card.suggestion.create`** new resource(s) that adopting this suggestion
-should apply to the current activity (e.g. for `medication-prescribe`, this
-would be the updated prescription as proposed by the suggestion).
+**`card.suggestion.create`** new resource(s) that this suggestion
+applies within the current activity (e.g. for `medication-prescribe`, this
+would be an updated prescription as proposed by the suggestion).
 
 **`card.suggestion.delete`** id(s) of any resources to remove from the current
 activity (e.g. for the `order-review` activity, this would provide a way to
