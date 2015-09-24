@@ -2,6 +2,8 @@
 
 ## Request
 
+Trigger: `medication-prescribe` where user selects a medication in the process of writing a new prescription.
+
 ```
 POST https://cds-service.example.com/cms-price-check/$cds-hook
 Content-Type: application/json;charset=UTF-8
