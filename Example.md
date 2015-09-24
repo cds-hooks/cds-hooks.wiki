@@ -1,4 +1,4 @@
-# Simple price check servvice
+# Simple price check service
 
 ## Request
 
