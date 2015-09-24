@@ -2,7 +2,7 @@
 
 ## Request
 
-Trigger: `medication-prescribe` where user selects a medication in the process of writing a new prescription.
+Trigger: `medication-prescribe` event, where user has just selected a medication in the process of writing a new prescription. Note: the prescription isn't "done" yet, but we're already calling out for feedback.
 
 ```
 POST https://cds-service.example.com/cms-price-check/$cds-hook
