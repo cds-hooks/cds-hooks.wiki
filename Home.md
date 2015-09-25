@@ -91,7 +91,7 @@ e.g.  "https://medication-decider.example.com/$cds-hook"
 
 2. The codified `activity` of the hook (e.g. `medication-prescribe`)
 
-3. Optional "[pre-fetch template](./Prefetch-Templates)" describing what existing clinical data should be passed along with the call  (e.g. patient demographics, current medication list, current allergy list)
+3. Optional "[pre-fetch template](./Prefetch-Template)" describing what existing clinical data should be passed along with the call  (e.g. patient demographics, current medication list, current allergy list)
 
 4. Any special restrictions about when to call it (e.g. only for a certain
 subset of patients — this part is not standardized, but may be an important
