@@ -59,10 +59,10 @@ the steps are tied together by a common `activityId`:
   4. CDS service returns *decision* with user's choice
 
 Note: the `activityId` is globally unique and should contain enough entropy
-to be un-guessable.j
+to be un-guessable.
 
-**`activity`** name of the [[Activity]] the user is performing in the EHR, and for which
-this hook was triggered (e.g.  `patient-view`, or `medication-prescribe`)
+**`activity`** name of the Activity (drawn from the [[Activity|activity catalog]]) that the
+user is performing in the EHR, and for which this hook was triggered (e.g.  `patient-view`, or `medication-prescribe`). 
 
 **`redirect`** URL where an external app should send the user upon
 completion of an external interaction. This is relevant only for services that
@@ -180,3 +180,7 @@ prescription that a user had authored in an app session).
 activity (e.g. for the `order-review` activity, this would provide a way to
 remove orders from the pending list). In activities like `medication-prescribe`
 where only one "content" resource is ever relevant, this field may be omitted.
+
+
+## Trigger guards
+[onlyWhen: "MedicationOrder.medication"]
