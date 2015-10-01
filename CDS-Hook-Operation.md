@@ -32,7 +32,6 @@ The CDS Hook operation includes the following input fields:
      scopes: 
   },
   user: "Patient/123" | "RelatedPerson/456" | "Practitioner/789",
-  sessionId:              1..1 valueString,
   activityId:             1..1 valueString,
   activity:               1..1 valueString,
   redirect:               1..1 valueUri,
@@ -43,17 +42,24 @@ The CDS Hook operation includes the following input fields:
 
 (Note: the condensed representation above is shown for readability; when packed into a JSON structure for transmission, the fields will appear in a FHIR Parameters resource as `name`, `value[x]`, and `resource` fields. See [[example|Example]].)
 
-**`activityId`** A session consists of multiple activities performed
-in series or in parallel. (For example, a clinician might prescribe 
+**`activityId`** While working in the EHR, a user can perform
+multiple activities in series or in parallel. For example, a clinician might prescribe 
 two drugs in a row; each prescription activity would be assigned a
-unique `activityId`.) This allows an external
+unique `activityId`. The [[Activity|activity catalog]]
+provides a description of what user events should initiate and terminate 
+a given activity. This allows an external
 service to associate requests with activity state, which is necessary to
-support the following app-centric decision sequence:
+support the following app-centric decision sequence, where
+the steps are tied together by a common `activityId`:
 
-  1. return *app link card* (on 1st invocation)
-  2. interact with user via app (after user clicks link)
-  3. (flow returns to EHR)
-  4. return *decision* with user's choice (on 2nd invocation)
+  0. EHR invokes CDS hook
+  1. CDS service returns *app link card*
+  2. User clicks app link and interacts with app
+  3. Flow returns to EHR, which re-invokes CDS hook
+  4. CDS service returns *decision* with user's choice
+
+Note: the `activityId` is globally unique and should contain enough entropy
+to be un-guessable.j
 
 **`activity`** name of the [[Activity]] the user is performing in the EHR, and for which
 this hook was triggered (e.g.  `patient-view`, or `medication-prescribe`)
