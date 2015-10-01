@@ -33,7 +33,7 @@ The CDS Hook operation includes the following input fields:
   },
   user: "Patient/123" | "RelatedPerson/456" | "Practitioner/789",
   activityId:             1..1 valueString,
-  activity:               1..1 valueCode,
+  activity:               1..1 valueUri,
   redirect:               1..1 valueUri,
   context:                0..* resource(Any),
   preFetchData:           0..1 resource(Bundle)
@@ -61,8 +61,7 @@ the steps are tied together by a common `activityId`:
 Note: the `activityId` is globally unique and should contain enough entropy
 to be un-guessable.
 
-**`activity`** name of the Activity (drawn from the [[Activity|activity catalog]]) that the
-user is performing in the EHR, and for which this hook was triggered (e.g.  `patient-view`, or `medication-prescribe`). 
+**`activity`** name of the Activity (expressed as a URI drawn from the [[Activity|activity catalog]]) that the user is performing in the EHR, and for which this hook was triggered (e.g.  `patient-view`, or `medication-prescribe`). 
 
 **`redirect`** URL where an external app should send the user upon
 completion of an external interaction. This is relevant only for services that
