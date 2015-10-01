@@ -42,6 +42,9 @@ The CDS Hook operation includes the following input fields:
 
 (Note: the condensed representation above is shown for readability; when packed into a JSON structure for transmission, the fields will appear in a FHIR Parameters resource as `name`, `value[x]`, and `resource` fields. See [[example|Example]].)
 
+(Question/Note: for context resources, we may want to communicate whether or not the resource has
+been persisted to the EHR. Maybe this would mean adding a "not-yet-persisted" tag.)
+
 **`activityId`** While working in the EHR, a user can perform
 multiple activities in series or in parallel. For example, a clinician might prescribe 
 two drugs in a row; each prescription activity would be assigned a
@@ -91,8 +94,12 @@ The CDS Hook operation includes the following input fields:
   card:                   0..*
   {
     summary:              1..1 valueString,
-    source:               1..1 valueString,
+    source:               {
+      label:              0..1 valueString,
+      url:                0..* valueUri
+    },
     indicator:            1..1 valueCode,
+    category:             1..1 valueCode,
     detail:               0..1 valueString,
     suggestion:           0..*
     {
