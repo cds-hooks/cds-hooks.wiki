@@ -92,7 +92,7 @@ The CDS Hook operation includes the following input fields:
   {
     summary:              1..1 valueString,
     source:               1..1 valueString,
-    indicator:            1..1 valueString,
+    indicator:            1..1 valueCode,
     detail:               0..1 valueString,
     suggestion:           0..*
     {
@@ -116,6 +116,8 @@ The CDS Hook operation includes the following input fields:
 
 (Note: the condensed representation above is shown for readability; when packed into a JSON structure for transmission, the fields will appear in a FHIR Parameters resource as `name`, `value[x]`, and `resource` fields. See [[example|Example]].)
 
+(Note: if the CDS service encounters an error, it should return an `OperationOutcome` instead of a set of cards.)
+
 **`card`** grouping structure representing a CDS result to be displayed to the
 user. Cards can provide a combination of information (for reading), suggested
 actions (to be applied if a user selects them), and links (to launch an app if
@@ -130,8 +132,9 @@ information displayed on this card
 
 **`card.indicator`** hint about the urgency/importance of what this card
 conveys. Allowed values, in order of increasing urgency, are: `success`,
-`info`, `warning`, `danger`. The EHR can use this fields to help make UI
-display decisions such as sort order or coloring.
+`info`, `warning`, `hard-stop`. The EHR can use this fields to
+help make UI display decisions such as sort order or coloring. The value 
+`hard-stop` indicates that the workflow **should not be allowed to proceed**. 
 
 **`card.detail`** optional detailed information to display, represented in Markdown. (Typically these details are only presented if the user clicks a link like "more details...".)
 
