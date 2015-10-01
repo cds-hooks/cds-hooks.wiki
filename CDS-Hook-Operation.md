@@ -25,6 +25,13 @@ The CDS Hook operation includes the following input fields:
 
 ```
 {
+  server: {
+     base: 
+     bearer token:
+     expiration time:
+     scopes: 
+  },
+  user: "Patient/123" | "RelatedPerson/456" | "Practitioner/789",
   sessionId:              1..1 valueString,
   activityId:             1..1 valueString,
   activity:               1..1 valueString,
@@ -36,15 +43,10 @@ The CDS Hook operation includes the following input fields:
 
 (Note: the condensed representation above is shown for readability; when packed into a JSON structure for transmission, the fields will appear in a FHIR Parameters resource as `name`, `value[x]`, and `resource` fields. See [[example|Example]].)
 
-**`sessionId`** opaque string representing the current user's EHR session,
-with enough entropy to be non-guessable. The same value should be
-used for all requests that occur within this session, allowing an external
-service to associate requests and maintain session state if desired.
-
-**`activityId`** opaque string representing the current user's activity
-within the EHR session, with enough entropy to be non-guessable. The same
-value should be used for all requests that occur within a single
-activity (e.g. prescribing a single medication). This allows an external
+**`activityId`** A session consists of multiple activities performed
+in series or in parallel. (For example, a clinician might prescribe 
+two drugs in a row; each prescription activity would be assigned a
+unique `activityId`.) This allows an external
 service to associate requests with activity state, which is necessary to
 support the following app-centric decision sequence:
 
