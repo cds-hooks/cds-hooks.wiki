@@ -33,7 +33,7 @@ The CDS Hook operation includes the following input fields:
   },
   user: "Patient/123" | "RelatedPerson/456" | "Practitioner/789",
   activityId:             1..1 valueString,
-  activity:               1..1 valueString,
+  activity:               1..1 valueCode,
   redirect:               1..1 valueUri,
   context:                0..* resource(Any),
   preFetchData:           0..1 resource(Bundle)
