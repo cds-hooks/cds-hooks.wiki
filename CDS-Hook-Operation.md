@@ -25,15 +25,16 @@ The CDS Hook operation includes the following input fields:
 
 ```
 {
-  server: {
-     base: 
-     bearer token:
-     expiration time:
-     scopes: 
-  },
-  user: "Patient/123" | "RelatedPerson/456" | "Practitioner/789",
-  activityId:             1..1 valueString,
   activity:               1..1 valueUri,
+  activityId:             1..1 valueString,
+  server:                 0..1 {
+    base:                 1..1 valueString,
+    token:                1..1 valueString,
+    expires:              1..1 valueInteger,          
+    scopes:               1..1 valueString
+  },
+  user:                   1..1 valueString,
+  patient:                1..1 valueString,
   redirect:               1..1 valueUri,
   context:                0..* resource(Any),
   preFetchData:           0..1 resource(Bundle)
@@ -43,7 +44,9 @@ The CDS Hook operation includes the following input fields:
 (Note: the condensed representation above is shown for readability; when packed into a JSON structure for transmission, the fields will appear in a FHIR Parameters resource as `name`, `value[x]`, and `resource` fields. See [[example|Example]].)
 
 (Question/Note: for context resources, we may want to communicate whether or not the resource has
-been persisted to the EHR. Maybe this would mean adding a "not-yet-persisted" tag.)
+been persisted to the EHR. Maybe this would mean adding a "not-yet-persisted" tag to those resources.)
+
+**`activity`** name of the Activity (expressed as a URI drawn from the [[Activity|activity catalog]]) that the user is performing in the EHR, and for which this hook was triggered (e.g.  `https://cds-hooks.smarthealthit.org/activity/patient-view`, or `https://cds-hooks.smarthealthit.org/activity/medication-prescribe`). 
 
 **`activityId`** While working in the EHR, a user can perform
 multiple activities in series or in parallel. For example, a clinician might prescribe 
@@ -64,7 +67,6 @@ the steps are tied together by a common `activityId`:
 Note: the `activityId` is globally unique and should contain enough entropy
 to be un-guessable.
 
-**`activity`** name of the Activity (expressed as a URI drawn from the [[Activity|activity catalog]]) that the user is performing in the EHR, and for which this hook was triggered (e.g.  `patient-view`, or `medication-prescribe`). 
 
 **`redirect`** URL where an external app should send the user upon
 completion of an external interaction. This is relevant only for services that
