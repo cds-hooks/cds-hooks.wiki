@@ -27,15 +27,17 @@ The CDS Hook operation includes the following input fields:
 {
   activity:               1..1 valueUri,
   activityId:             1..1 valueString,
-  server:                 0..1 {
-    base:                 1..1 valueString,
-    token:                1..1 valueString,
-    expires:              1..1 valueInteger,          
-    scopes:               1..1 valueString
+  fhirServer:             1..1 valueUri,
+  oauth:                  1..1 {
+    access_token:         1..1 valueString,
+    token_type:           1..1 valueString("bearer")
+    scope:                1..1 valueString,
+    expires_in:           1..1 valueInteger          
   },
-  user:                   1..1 valueString,
-  patient:                1..1 valueString,
   redirect:               1..1 valueUri,
+  user:                   0..1 valueString,
+  patient:                0..1 valueString,
+  location:               0..1 valueString,
   context:                0..* resource(Any),
   preFetchData:           0..1 resource(Bundle)
 }
@@ -52,7 +54,7 @@ been persisted to the EHR. Maybe this would mean adding a "not-yet-persisted" ta
 multiple activities in series or in parallel. For example, a clinician might prescribe 
 two drugs in a row; each prescription activity would be assigned a
 unique `activityId`. The [[Activity|activity catalog]]
-provides a description of what user events should initiate and terminate 
+provides a description of what events should initiate and terminate 
 a given activity. This allows an external
 service to associate requests with activity state, which is necessary to
 support the following app-centric decision sequence, where
