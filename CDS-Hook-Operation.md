@@ -53,7 +53,7 @@ been persisted to the EHR. Maybe this would mean adding a "not-yet-persisted" ta
 **`activityId`** While working in the EHR, a user can perform
 multiple activities in series or in parallel. For example, a clinician might prescribe 
 two drugs in a row; each prescription activity would be assigned a
-unique `activityId`. The [[Activity|activity catalog]]
+unique `activityId`. The [[activity catalog|Activity]]
 provides a description of what events should initiate and terminate 
 a given activity. This allows an external
 service to associate requests with activity state, which is necessary to
