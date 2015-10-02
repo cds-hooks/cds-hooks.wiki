@@ -6,9 +6,9 @@ a *specific activity* within that user sesssion (e.g. opening a patient record;
 prescribing a new med; or reviewing orders before signing them).
 
 Specific activities (cataloged in [[this extensible set|Activity]]) each carry
-some contextual data. For example, the `medication-prescribe` activity
+some contextual data. For example, the `https://smarthealthit.org/cds/medication-prescribe` activity
 carries contextual data including the MedicationOrder that the user is
-currently authoring; and the `order-review` activity
+currently authoring; and the `https://smarthealthit.org/cds/order-review` activity
 carries  contextual data including the set of orders being reviewed on-screen
 by the user (including resources of type MedicationOrder, DiagnosticOrder,
 DeviceUseRequest, ReferralRequest, and ProcedureRequest).
@@ -46,7 +46,7 @@ The CDS Hook operation includes the following input fields:
 (Question/Note: for context resources, we may want to communicate whether or not the resource has
 been persisted to the EHR. Maybe this would mean adding a "not-yet-persisted" tag to those resources.)
 
-**`activity`** name of the Activity (expressed as a URI drawn from the [[Activity|activity catalog]]) that the user is performing in the EHR, and for which this hook was triggered (e.g.  `https://cds-hooks.smarthealthit.org/activity/patient-view`, or `https://cds-hooks.smarthealthit.org/activity/medication-prescribe`). 
+**`activity`** name of the Activity (expressed as a URI drawn from the [[Activity|activity catalog]]) that the user is performing in the EHR, and for which this hook was triggered (e.g. `https://smarthealthit.org/cds/patient-view`, or `https://smarthealthit.org/cds/medication-prescribe`). 
 
 **`activityId`** While working in the EHR, a user can perform
 multiple activities in series or in parallel. For example, a clinician might prescribe 
