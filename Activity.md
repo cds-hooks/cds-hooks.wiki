@@ -23,7 +23,7 @@ prescription-in-progress.
 
 ```
 {
-  "name": "content",
+  "name": "context",
   "resource": {
     "resourceType": "MedicationPrescription",
     "medicationCodeableConcept: {...}
