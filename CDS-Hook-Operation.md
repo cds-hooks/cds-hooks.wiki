@@ -106,8 +106,7 @@ The CDS Hook operation defines the following output fields:
 
 ```
 {
-  card:                   0..*
-  {
+  card:                   0..* {
     summary:              1..1 valueString,
     detail:               0..1 valueString,
     indicator:            1..1 valueCode,
@@ -115,20 +114,17 @@ The CDS Hook operation defines the following output fields:
       label:              1..1 valueString,
       url:                0..1 valueUri
     },
-    suggestion:           0..*
-    {
+    suggestion:           0..* {
       label:              0..1 valueString,
       create:             0..* resource,
       delete:             0..* valueString
     },
-    link:                 0..*
-    {
+    link:                 0..* {
       label:              0..1 valueString,
       url:                0..1 valueUri
     }
   },
-  decision:               0..*
-  {
+  decision:               0..* {
     create:               0..* resource,
     delete:               0..* valueString
   }
