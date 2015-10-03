@@ -37,7 +37,7 @@ The CDS Hook operation includes the following input fields:
   redirect:               1..1 valueUri,
   user:                   0..1 valueString,
   patient:                0..1 valueString,
-  location:               0..1 valueString,
+  encounter:              0..1 valueString,
   context:                0..* resource(Any),
   preFetchData:           0..1 resource(Bundle)
 }
@@ -69,6 +69,18 @@ the steps are tied together by a common `activityInstance`:
 Note: the `activityInstance` is globally unique and should contain enough entropy
 to be un-guessable.
 
+**`fhirServer`** Base URL for the calling EHR's FHIR server. The scheme should be `https`.
+
+**`oauth`** Security details allowing the CDS service to connect to the EHR's FHIR server.
+The four properties are drawn directly from the OAuth 2.0 specification (which is the 
+reason why they use `snake_case`, while other properties use `camelCase`). The `oauth` fields
+allow the CDS service to access data on behalf of the current user, and represent a scope
+of access limited by the current user's permission status. The `access_token`
+should be presented as an OAuth bearer token for any API calls the CDS service makes
+to the EHR, by including it in an `Authorization: Bearer {{token}}` header. The `token_type`
+is a fixed value (`Bearer`). `expires_in` is the token lifetime, expressed as an
+integer number of seconds. Finally, `scope` represents the set of scopes assigned to this
+token (see [SMART on FHIR scopes](http://docs.smarthealthit.org/authorization/scopes-and-launch-context/)).
 
 **`redirect`** URL where an external app should send the user upon
 completion of an external interaction. This is relevant only for services that
@@ -78,6 +90,13 @@ interaction. (*Design note*: this field is supplied up-front, as part of the
 initial request, to avoid requiring the EHR to embed any structured content in
 app launch links. This helps support an important "degenerate" use case for app
 link cards: pointing to static content. See below for details.)
+
+**`user`** The  FHIR resource type + id representing the current user. For example,
+`Practitioner/123`. The type is one of: `Practitioner`, `Patient`, or `RelatedPerson`.
+
+**`patient`** The  FHIR resource id of the current patient. For example, `123`.
+
+**`encounter`** The  FHIR resource id of the current encounter.  For example, `123`.
 
 **`context`** activity-specific contextual data (see [[Activity]]) that an external service
 needs. (For exampe, with the `order-review` activity this will include
@@ -91,7 +110,7 @@ REST API calls against the EHR server to obtain additional data ad-hoc.)
 
 ## Output (return) fields
 
-The CDS Hook operation includes the following input fields:
+The CDS Hook operation defines the following output fields:
 
 ```
 {
@@ -100,7 +119,7 @@ The CDS Hook operation includes the following input fields:
     summary:              1..1 valueString,
     source:               {
       label:              0..1 valueString,
-      url:                0..* valueUri
+      url:                0..1 valueUri
     },
     indicator:            1..1 valueCode,
     category:             1..1 valueCode,
@@ -114,7 +133,7 @@ The CDS Hook operation includes the following input fields:
     link:                 0..*
     {
       label:              0..1 valueString,
-      url:                0..* valueUri
+      url:                0..1 valueUri
     }
   },
   decision:               0..*
@@ -127,8 +146,6 @@ The CDS Hook operation includes the following input fields:
 
 (Note: the condensed representation above is shown for readability; when packed into a JSON structure for transmission, the fields will appear in a FHIR Parameters resource as `name`, `value[x]`, and `resource` fields. See [[example|Example]].)
 
-(Note: if the CDS service encounters an error, it should return an `OperationOutcome` instead of a set of cards.)
-
 **`card`** grouping structure representing a CDS result to be displayed to the
 user. Cards can provide a combination of information (for reading), suggested
 actions (to be applied if a user selects them), and links (to launch an app if
@@ -138,8 +155,13 @@ displaying suggestions using buttons, and links using underlined text.
 **`card.summary`** one-sentence, <140-character summary message for display to
 the user inside of this card.
 
-**`card.source`** short human-readable description of the source of the
+**`card.source.label`** short human-readable description of the source of the
 information displayed on this card
+
+**`card.source.url`** URL representing the source (if any), where the user can learn
+more about what this *type of card* means and how to interpret it. Note that `source.url`
+should not be used to supply a context-specific "drill-down" view of the
+information on this card purposes. For that, use `link.url` instead.
 
 **`card.indicator`** hint about the urgency/importance of what this card
 conveys. Allowed values, in order of increasing urgency, are: `success`,
@@ -147,7 +169,9 @@ conveys. Allowed values, in order of increasing urgency, are: `success`,
 help make UI display decisions such as sort order or coloring. The value 
 `hard-stop` indicates that the workflow **should not be allowed to proceed**. 
 
-**`card.detail`** optional detailed information to display, represented in Markdown. (Typically these details are only presented if the user clicks a link like "more details...".)
+**`card.detail`** optional detailed information to display, represented in Markdown. (For
+non-urgent cards, the EHR may hide these details until the user clicks a link like
+"view more details...".)
 
 **`card.suggestion`** grouping structure for *suggestion cards* that allow a service
 to suggest (and a user to accept) a set of changes in the context of the current activity
@@ -195,5 +219,5 @@ remove orders from the pending list). In activities like `medication-prescribe`
 where only one "content" resource is ever relevant, this field may be omitted.
 
 
-## Trigger guards
-[onlyWhen: "MedicationOrder.medication"]
+### Errors
+In cases where the CDS service encounters an error, it should return an `OperationOutcome` (instead of a `Parameters` response with set of cards).
