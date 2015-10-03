@@ -133,11 +133,11 @@ The CDS Hook operation defines the following output fields:
 
 (Note: the condensed representation above is shown for readability; when packed into a JSON structure for transmission, the fields will appear in a FHIR Parameters resource as `name`, `value[x]`, and `resource` fields. See [[example|Example]].)
 
-**`card`** grouping structure representing a CDS result to be displayed to the
-user. Cards can provide a combination of information (for reading), suggested
-actions (to be applied if a user selects them), and links (to launch an app if
-the user selects them). The EHR decides how to display cards, but we recommend
-displaying suggestions using buttons, and links using underlined text.
+**`card`** one CDS result for the EHR to present to the user. Cards can provide a 
+combination of information (for reading), suggested actions (to be applied if a user
+selects them), and links (to launch an app if the user selects them). The EHR decides
+how to display cards, but we recommend displaying suggestions using buttons, and
+links using underlined text.
 
 **`card.summary`** one-sentence, <140-character summary message for display to
 the user inside of this card.
@@ -146,20 +146,21 @@ the user inside of this card.
 non-urgent cards, the EHR may hide these details until the user clicks a link like
 "view more details...".)
 
-**`card.indicator`** hint about the urgency/importance of what this card
+**`card.indicator`**  urgency/importance of what this card
 conveys. Allowed values, in order of increasing urgency, are: `success`,
 `info`, `warning`, `hard-stop`. The EHR can use this field to
 help make UI display decisions such as sort order or coloring. The value 
 `hard-stop` indicates that the workflow **should not be allowed to proceed**. 
 
-**`card.source`** grouping structure for a short human-readable description (`label`)
-of the source of the information displayed on this card, with an optional link (`url`) 
-where the user can learn more about what this *type of card* means and how to interpret
-it. Note that `source.url` should **not** be used to supply a context-specific "drill-down"
-view of the information on this card. For that, use `link.url` instead.
+**`card.source`** grouping structure for a short, human-readable description (in `source.label`)
+of the source of the information displayed on this card, with an optional link (in `source.url`) 
+where the user can learn more about the organization or data set that provided
+the information on this card. Note that `source.url` should **not** be used to
+supply a context-specific "drill-down" view of the information on this card. For that,
+use `link.url` instead.
 
-**`card.suggestion`** grouping structure for *suggestion cards* that allow a service
-to suggest (and a user to accept) a set of changes in the context of the current activity
+**`card.suggestion`** grouping structure for *suggestion cards*, which allow a service
+to suggest a set of changes in the context of the current activity
 (e.g.  changing the dose of the medication currently being prescribed, for the
 `medication-prescribe` activity)
 
@@ -169,14 +170,14 @@ suggestion).
 
 **`card.suggestion.create`** new resource(s) that this suggestion
 applies within the current activity (e.g. for `medication-prescribe`, this
-would be an updated prescription as proposed by the suggestion).
+holds the updated prescription as proposed by the suggestion).
 
 **`card.suggestion.delete`** id(s) of any resources to remove from the current
 activity (e.g. for the `order-review` activity, this would provide a way to
 remove orders from the pending list). In activities like `medication-prescribe`
 where only one "content" resource is ever relevant, this field may be omitted.
 
-**`card.link`** grouping structure representing a link to an app that the user
+**`card.link`** grouping structure for a link to an app that the user
 might want to run for additional information or to help guide a decision.
 
 **`card.link.label`** human-readable label to display for this link (e.g. the EHR
@@ -185,8 +186,8 @@ might render this as the underlined text of a clickable link).
 **`card.link.url`** URL to load when a user clicks on this link. Note that this
 may be a "deep link" with context embedded in path segments, query parameters,
 or a hash. In general this URL should embed enough context for the app to
-determine the `sessionId`, `activityId`, and `redirect` url upon downstream
-launch, bbecause the EHR will simply use this url as-is, without appending any parameters
+determine the `activityInstance`, and `redirect` url upon downstream
+launch, because the EHR will simply use this url as-is, without appending any parameters
 at launch time.
 
 **`decision`** grouping structure representing a decision to be applied directly to
