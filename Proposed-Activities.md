@@ -1,3 +1,5 @@
+## Template
+
 Please use the following template for proposing new activities:
 
 
@@ -16,5 +18,9 @@ and what it returns.)
   "resource": {Example of contextual data}
 }
 ```
+
+---
+
+## Catalog
 
 ---
