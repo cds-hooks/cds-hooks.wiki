@@ -76,8 +76,8 @@ The `oauth` fields allow the CDS service to access in a context limited by the c
     Authorization: Bearer {{token}}
 
 **`redirect`** This field is only used by services that
-will return an *app link card*: if/when a user clicks through to launch an app,
-it will be the app's job to send the user to *this `redirect` URL* upon completion of user
+will return an *app link card*: when a user clicks the card's link to launch an app,
+it becomes the app's job to send the user to *this `redirect` URL* upon completion of user
 interaction. (*Design note*: this field is supplied up-front, as part of the
 initial request, to avoid requiring the EHR to append any content to
 app launch links. This helps support an important "degenerate" use case for app
