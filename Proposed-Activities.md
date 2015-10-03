@@ -1,4 +1,4 @@
-Please use the following template for proposing news activities:
+Please use the following template for proposing new activities:
 
 
 ---
