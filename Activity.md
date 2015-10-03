@@ -6,7 +6,7 @@ cases. To propose a new activity, please add it to the [[Proposed Activities]] p
 
 ---
 
-### `medication-prescribe` activity
+### `medication-prescribe`
 
 ```
 {
@@ -33,7 +33,7 @@ prescription-in-progress.
 
 ---
 
-### `order-review` activity
+### `order-review`
 
 ```
 {
@@ -61,7 +61,7 @@ ReferralRequest, and ProcedureRequest
 ```
 ---
 
-### `patient-view` activity
+### `patient-view`
 
 ```
 {
