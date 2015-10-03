@@ -109,13 +109,12 @@ The CDS Hook operation defines the following output fields:
   card:                   0..*
   {
     summary:              1..1 valueString,
-    source:               {
-      label:              0..1 valueString,
+    detail:               0..1 valueString,
+    indicator:            1..1 valueCode,
+    source:               1..1 {
+      label:              1..1 valueString,
       url:                0..1 valueUri
     },
-    indicator:            1..1 valueCode,
-    category:             1..1 valueCode,
-    detail:               0..1 valueString,
     suggestion:           0..*
     {
       label:              0..1 valueString,
@@ -147,13 +146,10 @@ displaying suggestions using buttons, and links using underlined text.
 **`card.summary`** one-sentence, <140-character summary message for display to
 the user inside of this card.
 
-**`card.source.label`** short human-readable description of the source of the
-information displayed on this card
 
-**`card.source.url`** URL representing the source (if any), where the user can learn
-more about what this *type of card* means and how to interpret it. Note that `source.url`
-should **not** be used to supply a context-specific "drill-down" view of the
-information on this card. For that, use `link.url` instead.
+**`card.detail`** optional detailed information to display, represented in Markdown. (For
+non-urgent cards, the EHR may hide these details until the user clicks a link like
+"view more details...".)
 
 **`card.indicator`** hint about the urgency/importance of what this card
 conveys. Allowed values, in order of increasing urgency, are: `success`,
@@ -161,9 +157,13 @@ conveys. Allowed values, in order of increasing urgency, are: `success`,
 help make UI display decisions such as sort order or coloring. The value 
 `hard-stop` indicates that the workflow **should not be allowed to proceed**. 
 
-**`card.detail`** optional detailed information to display, represented in Markdown. (For
-non-urgent cards, the EHR may hide these details until the user clicks a link like
-"view more details...".)
+**`card.source.label`** short human-readable description of the source of the
+information displayed on this card
+
+**`card.source.url`** URL representing the source (if any), where the user can learn
+more about what this *type of card* means and how to interpret it. Note that `source.url`
+should **not** be used to supply a context-specific "drill-down" view of the
+information on this card. For that, use `link.url` instead.
 
 **`card.suggestion`** grouping structure for *suggestion cards* that allow a service
 to suggest (and a user to accept) a set of changes in the context of the current activity
