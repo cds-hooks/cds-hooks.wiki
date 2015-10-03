@@ -6,9 +6,9 @@ a *specific activity* within that user sesssion (e.g. opening a patient record;
 prescribing a new med; or reviewing orders before signing them).
 
 Specific activities (cataloged in [[this extensible set|Activity]]) each carry
-some contextual data. For example, the `https://smarthealthit.org/cds/medication-prescribe` activity
+some contextual data. For example, the `medication-prescribe` activity
 carries contextual data including the MedicationOrder that the user is
-currently authoring; and the `https://smarthealthit.org/cds/order-review` activity
+currently authoring; and the `order-review` activity
 carries  contextual data including the set of orders being reviewed on-screen
 by the user (including resources of type MedicationOrder, DiagnosticOrder,
 DeviceUseRequest, ReferralRequest, and ProcedureRequest).
@@ -25,8 +25,8 @@ The CDS Hook operation includes the following input fields:
 
 ```
 {
-  activity:               1..1 valueUri,
-  activityId:             1..1 valueString,
+  activity:               1..1 valueCoding,
+  activityInstance:       1..1 valueString,
   fhirServer:             1..1 valueUri,
   oauth:                  1..1 {
     access_token:         1..1 valueString,
@@ -48,17 +48,17 @@ The CDS Hook operation includes the following input fields:
 (Question/Note: for context resources, we may want to communicate whether or not the resource has
 been persisted to the EHR. Maybe this would mean adding a "not-yet-persisted" tag to those resources.)
 
-**`activity`** name of the Activity (expressed as a URI drawn from the [[Activity|activity catalog]]) that the user is performing in the EHR, and for which this hook was triggered (e.g. `https://smarthealthit.org/cds/patient-view`, or `https://smarthealthit.org/cds/medication-prescribe`). 
+**`activity`** name of the Activity (expressed as a coding drawn from SMART's [[Activity|activity catalog]] — or some other catalog) that the user is performing in the EHR, and for which this hook was triggered (e.g. `patient-view`, or `medication-prescribe`). 
 
-**`activityId`** While working in the EHR, a user can perform
+**`activityInstance`** While working in the EHR, a user can perform
 multiple activities in series or in parallel. For example, a clinician might prescribe 
 two drugs in a row; each prescription activity would be assigned a
-unique `activityId`. The [[activity catalog|Activity]]
+unique `activityInstance`. The [[activity catalog|Activity]]
 provides a description of what events should initiate and terminate 
 a given activity. This allows an external
 service to associate requests with activity state, which is necessary to
 support the following app-centric decision sequence, where
-the steps are tied together by a common `activityId`:
+the steps are tied together by a common `activityInstance`:
 
   0. EHR invokes CDS hook
   1. CDS service returns *app link card*
@@ -66,7 +66,7 @@ the steps are tied together by a common `activityId`:
   3. Flow returns to EHR, which re-invokes CDS hook
   4. CDS service returns *decision* with user's choice
 
-Note: the `activityId` is globally unique and should contain enough entropy
+Note: the `activityInstance` is globally unique and should contain enough entropy
 to be un-guessable.
 
 
