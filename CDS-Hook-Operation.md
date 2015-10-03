@@ -157,10 +157,8 @@ conveys. Allowed values, in order of increasing urgency, are: `success`,
 help make UI display decisions such as sort order or coloring. The value 
 `hard-stop` indicates that the workflow **should not be allowed to proceed**. 
 
-**`card.source.label`** short human-readable description of the source of the
-information displayed on this card
-
-**`card.source.url`** URL representing the source (if any), where the user can learn
+**`card.source`** short human-readable description (`label`) of the source of the
+information displayed on this card, with an optional link (`url`) where the user can learn
 more about what this *type of card* means and how to interpret it. Note that `source.url`
 should **not** be used to supply a context-specific "drill-down" view of the
 information on this card. For that, use `link.url` instead.
