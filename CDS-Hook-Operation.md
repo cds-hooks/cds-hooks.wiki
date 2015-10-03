@@ -74,15 +74,11 @@ to be un-guessable.
 **`oauth`** Security details allowing the CDS service to connect to the EHR's FHIR server.
 The four properties are taken directly from the OAuth 2.0 specification (which is why they use 
 `snake_case`, instead of FHIR's conventional `camelCase`). The `oauth` fields
-allow the CDS service to access in a context limited by the current user's privileges.
-The `access_token` should be presented as an OAuth bearer token for any API calls the CDS service makes
-to the EHR, by including it in an Authorization header like:
+allow the CDS service to access in a context limited by the current user's privileges. The `token_type` is always the fixed value "Bearer". `expires_in` expresses the token lifetime as an
+integer number of seconds. `scope` represents the set of scopes assigned to this
+token (see [SMART on FHIR scopes](http://docs.smarthealthit.org/authorization/scopes-and-launch-context/)). Finally, `access_token` is a bearer token to be presented with any API calls the CDS service makes to the EHR, by including it in an Authorization header like:
 
     Authorization: Bearer {{token}}
-
-The `token_type` is a fixed value (`Bearer`). `expires_in` is the token lifetime, expressed as an
-integer number of seconds. Finally, `scope` represents the set of scopes assigned to this
-token (see [SMART on FHIR scopes](http://docs.smarthealthit.org/authorization/scopes-and-launch-context/)).
 
 **`redirect`** This field is only used by services that
 will return an *app link card*: if/when a user clicks through to launch an app,
