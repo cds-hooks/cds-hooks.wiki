@@ -4,6 +4,7 @@ We describe a set of "activities" to support common use cases out of the box.
 But **this is not a closed set**; anyone can define new activities to address new use
 cases. To propose a new activity, please add it to the [[Proposed Activities]] page of this wiki.
 
+---
 
 ### `medication-prescribe` activity
 
