@@ -30,7 +30,7 @@ The CDS Hook operation includes the following input fields:
   fhirServer:             1..1 valueUri,
   oauth:                  1..1 {
     access_token:         1..1 valueString,
-    token_type:           1..1 valueString("bearer")
+    token_type:           1..1 valueString,
     scope:                1..1 valueString,
     expires_in:           1..1 valueInteger          
   },
