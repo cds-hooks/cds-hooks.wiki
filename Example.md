@@ -13,21 +13,22 @@ Accept: application/json, text/plain, */*
   "resourceType": "Parameters", 
   "parameter": [
     {
-      "name": "sessionId", 
-      "valueString": "f03c7a21-dd02-4cd4-859f-3d0caa0ab42a"
-    },{
-      "name": "activityId", 
+      "name": "activity", 
+      "valueCoding": {
+        "system": "http://cds-hooks.smarthealthit.org/activity",
+        "code": "medication-prescribe"
+      }
+    },
+    {
+      "name": "activityInstance", 
       "valueString": "565a1dd3-71b2-4f75-8f55-692fcaaccbf6f"
     }, 
     {
       "name": "redirect", 
       "valueString": "https://ehr.example.com/service-done.html"
-    }, 
+    },  
     {
-      "name": "activity", 
-      "valueString": "evaluate-prescription"
-    }, 
-    {
+      "name": "context",
       "resource": {
         "status": "draft", 
         "startDate": "2015-09-18", 
@@ -64,9 +65,8 @@ Accept: application/json, text/plain, */*
           ]
         }, 
         "endDate": "2015-10-18"
-      }, 
-      "name": "context"
-    },
+      }
+    }
   ]
 }
 ```
