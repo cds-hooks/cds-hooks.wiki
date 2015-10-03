@@ -2,11 +2,19 @@
 
 We describe a set of "activities" to support common use cases out of the box.
 But **this is not a closed set**; anyone can define new activities to address new use
-cases.
+cases. To propose a new activity, please add it to the [[Proposed Activities]] page of this wiki.
+
 
 ### `medication-prescribe` activity
 
-**Purpose**: Inform an external CDS service that the user is in the proces sof
+```
+{
+  "system": "http://cds-hooks.smarthealthit.org/activity",
+  "code": "medication-prescribe"
+}
+```
+
+**Purpose**: Inform an external CDS service that the user is in the process of
 prescirbing a new medication, and elicit feedback about the
 prescription-in-progress.
 
@@ -24,6 +32,14 @@ prescription-in-progress.
 
 
 ### `order-review` activity
+
+```
+{
+  "system": "http://cds-hooks.smarthealthit.org/activity",
+  "code": "order-review"
+}
+```
+
 
 **Purpose**: Inform an external CDS service that the user is in the proces sof
 reviewing a set of orders, and elicit feedback about the orders being reviewed.
@@ -43,6 +59,13 @@ ReferralRequest, and ProcedureRequest
 ```
 
 ### `patient-view` activity
+
+```
+{
+  "system": "http://cds-hooks.smarthealthit.org/activity",
+  "code": "patient-view"
+}
+```
 
 **Purpose**: Inform an external CDS service that the user has just opened a new
 patient record and is viewing a summary screen or "face sheet", and elicit
