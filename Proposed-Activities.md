@@ -21,6 +21,6 @@ and what it returns.)
 
 ---
 
-## Catalog
+## Catalog of proposals
 
 ---
