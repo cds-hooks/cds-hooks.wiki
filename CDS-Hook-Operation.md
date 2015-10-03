@@ -84,12 +84,11 @@ The `token_type` is a fixed value (`Bearer`). `expires_in` is the token lifetime
 integer number of seconds. Finally, `scope` represents the set of scopes assigned to this
 token (see [SMART on FHIR scopes](http://docs.smarthealthit.org/authorization/scopes-and-launch-context/)).
 
-**`redirect`** URL where an external app should send the user upon
-completion of an external interaction. This is relevant only for services that
+**`redirect`** This field is only used by services that
 will return an *app link card*: if/when a user clicks through to launch an app,
-it will be the app's job to send the user to this URL upon completion of user
+it will be the app's job to send the user to *this `redirect` URL* upon completion of user
 interaction. (*Design note*: this field is supplied up-front, as part of the
-initial request, to avoid requiring the EHR to embed any structured content in
+initial request, to avoid requiring the EHR to append any content to
 app launch links. This helps support an important "degenerate" use case for app
 link cards: pointing to static content. See below for details.)
 
