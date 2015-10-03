@@ -53,7 +53,7 @@ ReferralRequest, and ProcedureRequest
 
 ```
 {
-  "name": "content",
+  "name": "context",
   "resource": {
     "resourceType": "DiagnosticOrder",
     "subject": ...
