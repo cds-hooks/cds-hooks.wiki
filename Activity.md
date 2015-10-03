@@ -30,6 +30,7 @@ prescription-in-progress.
 }
 ```
 
+---
 
 ### `order-review` activity
 
@@ -57,6 +58,7 @@ ReferralRequest, and ProcedureRequest
   }
 }
 ```
+---
 
 ### `patient-view` activity
 
