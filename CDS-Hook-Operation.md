@@ -162,7 +162,7 @@ information on this card. For that, use `link.url` instead.
 
 **`card.indicator`** hint about the urgency/importance of what this card
 conveys. Allowed values, in order of increasing urgency, are: `success`,
-`info`, `warning`, `hard-stop`. The EHR can use this fields to
+`info`, `warning`, `hard-stop`. The EHR can use this field to
 help make UI display decisions such as sort order or coloring. The value 
 `hard-stop` indicates that the workflow **should not be allowed to proceed**. 
 
