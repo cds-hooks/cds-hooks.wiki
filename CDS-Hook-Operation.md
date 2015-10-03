@@ -71,7 +71,7 @@ to be un-guessable.
 **`fhirServer`** Base URL for the calling EHR's FHIR server. The scheme should be `https`.
 
 **`oauth`** Security details allowing the CDS service to connect to the EHR's FHIR server.
-The `oauth` fields allow the CDS service to access in a context limited by the current user's privileges. `expires` expresses the token lifetime as an integer number of seconds. `scope` represents the set of scopes assigned to this token (see [SMART on FHIR scopes](http://docs.smarthealthit.org/authorization/scopes-and-launch-context/)). Finally, `token` is a bearer token to be presented with any API calls the CDS service makes to the EHR, by including it in an Authorization header like:
+These fields allow the CDS service to access EHR data in a context limited by the current user's privileges. `expires` expresses the token lifetime as an integer number of seconds. `scope` represents the set of scopes assigned to this token (see [SMART on FHIR scopes](http://docs.smarthealthit.org/authorization/scopes-and-launch-context/)). Finally, `token` is a bearer token to be presented with any API calls the CDS service makes to the EHR, by including it in an Authorization header like:
 
     Authorization: Bearer {{token}}
 
