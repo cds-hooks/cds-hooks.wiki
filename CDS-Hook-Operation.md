@@ -146,7 +146,6 @@ displaying suggestions using buttons, and links using underlined text.
 **`card.summary`** one-sentence, <140-character summary message for display to
 the user inside of this card.
 
-
 **`card.detail`** optional detailed information to display, represented in Markdown. (For
 non-urgent cards, the EHR may hide these details until the user clicks a link like
 "view more details...".)
@@ -157,11 +156,11 @@ conveys. Allowed values, in order of increasing urgency, are: `success`,
 help make UI display decisions such as sort order or coloring. The value 
 `hard-stop` indicates that the workflow **should not be allowed to proceed**. 
 
-**`card.source`** short human-readable description (`label`) of the source of the
-information displayed on this card, with an optional link (`url`) where the user can learn
-more about what this *type of card* means and how to interpret it. Note that `source.url`
-should **not** be used to supply a context-specific "drill-down" view of the
-information on this card. For that, use `link.url` instead.
+**`card.source`** grouping structure for a short human-readable description (`label`)
+of the source of the information displayed on this card, with an optional link (`url`) 
+where the user can learn more about what this *type of card* means and how to interpret
+it. Note that `source.url` should **not** be used to supply a context-specific "drill-down"
+view of the information on this card. For that, use `link.url` instead.
 
 **`card.suggestion`** grouping structure for *suggestion cards* that allow a service
 to suggest (and a user to accept) a set of changes in the context of the current activity
