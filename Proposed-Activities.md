@@ -5,13 +5,6 @@ Please use the following template for proposing new activities:
 
 ### `activity-name-expressed-as-noun-verb`
 
-```
-{
-  "system": "http://cds-hooks.smarthealthit.org/activity",
-  "code": "activity-name-expressed-as-noun-verb"
-}
-```
-
 **Purpose**: (Describe what this activity is for, when it occurs in a user's workflow,
 and what it returns.)
 
