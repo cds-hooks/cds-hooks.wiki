@@ -35,8 +35,8 @@ The CDS Hook operation includes the following input fields:
   },
   redirect:               1..1 valueUri,
   user:                   0..1 valueString,
-  patient:                0..1 valueString,
-  encounter:              0..1 valueString,
+  patient:                0..1 valueId,
+  encounter:              0..1 valueId,
   context:                0..* resource(Any),
   preFetchData:           0..1 resource(Bundle)
 }
@@ -117,7 +117,7 @@ The CDS Hook operation defines the following output fields:
     suggestion:           0..* {
       label:              0..1 valueString,
       create:             0..* resource,
-      delete:             0..* valueString
+      delete:             0..* valueId
     },
     link:                 0..* {
       label:              0..1 valueString,
@@ -126,7 +126,7 @@ The CDS Hook operation defines the following output fields:
   },
   decision:               0..* {
     create:               0..* resource,
-    delete:               0..* valueString
+    delete:               0..* valueId
   }
 }
 ```
