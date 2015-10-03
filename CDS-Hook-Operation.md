@@ -47,7 +47,7 @@ The CDS Hook operation includes the following input fields:
 (Question/Note: for context resources, we may want to communicate whether or not the resource has
 been persisted to the EHR. Maybe this would mean adding a "not-yet-persisted" tag to those resources.)
 
-**`activity`** name of the Activity (expressed as a coding drawn from SMART's [[Activity|activity catalog]] — or some other catalog) that the user is performing in the EHR, and for which this hook was triggered (e.g. `patient-view`, or `medication-prescribe`). 
+**`activity`** name of the Activity (expressed as a coding, preferably drawn from SMART's [[activity catalog|Activity]]) that the user is performing in the EHR, and for which this hook was triggered (e.g. `patient-view`, or `medication-prescribe`). 
 
 **`activityInstance`** While working in the EHR, a user can perform
 multiple activities in series or in parallel. For example, a clinician might prescribe 
