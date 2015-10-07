@@ -1,5 +1,7 @@
 # Simple price check service
 
+**TODO:** Update field names to match the current `$cds-hook` operation. They have fallen out of sync.
+
 ## Request
 
 Trigger: `medication-prescribe` event, where user has just selected a medication in the process of writing a new prescription. Note: the prescription isn't "done" yet, but we're already calling out for feedback.
