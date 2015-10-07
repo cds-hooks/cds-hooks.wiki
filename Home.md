@@ -2,13 +2,10 @@
 
 This specification describes a
 ["hook"](http://en.wikipedia.org/wiki/Hooking)-based pattern for invoking
-decision support from within a clinical workflow. It augments the EHR
-to offer an opportunity for CDS Services to learn about in-workflow user
-activity, collect additional data, and propose actionable recommendations. The
-API supports:
+decision support from within a clinician's EHR workflow. The API supports:
 
-1. Synchronous, triggered CDS calls that return advice or recommendations
-2. Launching a user-facing SMART app when CDS requires human interaction
+1. Synchronous, workflow-triggered CDS calls that return advice or actionable recommendations
+2. Launching a user-facing SMART app when CDS requires deeper interaction
 3. Long-running, non-modal CDS sessions that observe EHR activity in progress
 
 ## Design goals
