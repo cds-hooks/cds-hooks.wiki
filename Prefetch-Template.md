@@ -4,7 +4,7 @@ If real-world performance were no issue, an EHR could launch a CDS Service passi
 
 But CDS services must respond quickly (on the order of 500 ms), and so we provide a performance tweak that allows an app to register a "pre-fetch template" with the EHR ahead of time.
 
-The pre-fetch template is a FHIR Bundle including a list of templated `read` and `search` operations to perform, where the following variables are defined:
+The pre-fetch template is a list of  search URLs for `read` and `search` operations to perform, where the following variables are defined:
 
 |variable|meaning|
 ---------|--------
@@ -24,21 +24,10 @@ Here is an example pre-fetch template for a CDS service that wants to know, at c
  * Most recent Hemoglobin A1c reading for this patient
 
 ```
-{
-  "resourceType": "Bundle",
-  "type": "batch",
-  "entry": [{
-    "transaction" {
-      "method": "GET",
-      "url": "Patient/{{Patient.id}}"
-    }
-  },{
-    "transaction" {
-      "method": "GET",
-      "url": "Observation?subject:Patient={{Patient.id}}&code=4548-4&_count=1&sort:sac=date"
-    }
-  }]
-}
+    "url": [
+      "Patient/{{Patient.id}}", 
+      "Observation?subject:Patient={{Patient.id}}&code=4548-4&_count=1&sort:sac=date"
+   ] 
 ```
 
 #### Example pre-fetch-data
