@@ -8,7 +8,10 @@
 [[Security]]  
 
 ## Examples
-[[Example Invocation|Example]]  
+[[Example Invocation|Example]]
+
+## Get involved!
+[CDS Hooks Google Group](https://groups.google.com/forum/#!managemembers/cds-hooks)
 
 ## Live Demo
 http://hooks.fhir.me/
