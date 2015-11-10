@@ -11,7 +11,7 @@
 [[Example Invocation|Example]]
 
 ## Get involved!
-[CDS Hooks Google Group](https://groups.google.com/forum/#!managemembers/cds-hooks)
+[CDS Hooks Google Group](https://groups.google.com/forum/#!forum/cds-hooks)
 
 ## Live Demo
 http://hooks.fhir.me/
