@@ -28,7 +28,7 @@ The CDS Hook operation includes the following input fields:
   activity:               1..1 valueCoding,
   activityInstance:       1..1 valueString,
   fhirServer:             1..1 valueUri,
-  oauth:                  1..1 {
+  oauth:                  0..1 {
     token:                1..1 valueString,
     scope:                1..1 valueString,
     expires:              1..1 valueInteger          
