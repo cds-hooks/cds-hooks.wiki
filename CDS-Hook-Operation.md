@@ -15,6 +15,8 @@ DeviceUseRequest, ReferralRequest, and ProcedureRequest).
 
 The CDS service responds with a set of **CDS Cards** and a set of **CDS Decisions**.
 
+Note: a CDS Service can advertise which hooks (e.g. which activity codes) it supports in it's FHIR conformance statement using the extension URL "http://fhir-registry.smarthealthit.org/StructureDefinition/cds-activity", where each extension has a value which is a Coding
+
 ## Example
 
 For a complete example of a CDS Hooks exchange, see [[Example]].
