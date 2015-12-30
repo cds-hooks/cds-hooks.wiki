@@ -94,6 +94,29 @@ e.g.  "https://medication-decider.example.com/$cds-hook"
 subset of patients — this part is not standardized, but may be an important
 performance optimization)
 
+One way to manage the registration is to declare the hooks that a CDS server supports in it's FHIR conformance statement. When a CDS server does this, the assumed URL to invoke is [base]/$cds-hook where base is FHIR Server address. When declaring a CDS-Hook activity, the declaration in a Conformance statement looks like this:
+
+    "rest" : { 
+     "extension" : [{
+      "url": "http://fhir-registry.smarthealthit.org/StructureDefinition/cds-activity"
+      "extension": [{
+        "url": "name",
+        "valueString": "Fetch Patient Alerts"
+      }, {
+        "url": "activity",
+        "valueCoding": {
+          "system": "http://cds-hooks.smarthealthit.org/activity",
+          "code": "patient-view",
+          "display": "Provide any important information about a patient"
+        }
+      }, { 
+        "url": "preFetchOptional",
+        "valueString": "Patient/{{Patient.id}}"
+      }],
+    }
+
+The 3 things to declare are - the name of the operation, the activity code that describes the interaction, and any preFetch URLs. The conformance statement differentiates between optional and mandatory ("preFetchMandatory") entries for the pre-fetch. in principle, all entries in the pre-fetch are optional; the CDS Server will fetch the data itself if it wants it. But this is only possible if  the request is accompanied by a URL of a FHIR server that the CDS server may consult for additional information_. If it's not, then the data must be provided in the preFetchData in the request.
+
 ## Security
 
 For details about the OAuth 2.0 based security model, see [[Security]]
