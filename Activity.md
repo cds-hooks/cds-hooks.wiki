@@ -4,7 +4,9 @@ We describe a set of "activities" to support common use cases out of the box.
 But **this is not a closed set**; anyone can define new activities to address new use
 cases. To propose a new activity, please add it to the [[Proposed Activities]] page of this wiki.
 
-Note that each activity name below is a `code` that should be used to create a `coding` as follows:
+Note that each activity (e.g. `medication-prescribe`) represents something the user is doing in the EHR; various hooks might respond to the same activity (e.g. a "price check" service and a "prior authorization" service might both respond to `medication-prescribe`).
+
+Note also that each activity name below is a `code` that should be used to create a `coding` as follows:
 
     {
       "system": "http://cds-hooks.smarthealthit.org/activity",
