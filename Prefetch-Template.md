@@ -24,7 +24,7 @@ Here is an example pre-fetch template for a CDS service that wants to know, at c
  * Most recent Hemoglobin A1c reading for this patient
 
 ```
-    "url": [
+    "preFetchTemplate": [
       "Patient/{{Patient.id}}", 
       "Observation?subject:Patient={{Patient.id}}&code=4548-4&_count=1&sort:sac=date"
    ] 
