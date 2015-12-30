@@ -98,7 +98,7 @@ One way to manage the registration is to declare the hooks that a CDS server sup
 
     "rest" : { 
      "extension" : [{
-      "url": "http://fhir-registry.smarthealthit.org/StructureDefinition/cds-activity"
+      "url": "http://fhir-registry.smarthealthit.org/StructureDefinition/cds-activity",
       "extension": [{
         "url": "name",
         "valueString": "Fetch Patient Alerts"
