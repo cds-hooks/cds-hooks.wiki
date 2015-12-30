@@ -11,3 +11,5 @@ on both sides:
 
  * EHR registers its JSON Web Key Set URL with the CDS Service, obtaining a `client_id`
  * CDS Service registers its JSON Web Key Set URL with the EHR, obtaining a `client_id`
+
+Note: it's also possible to use cds-hooks without using OAuth/registration, but this is only appropriate where there is no PHI etc involved (terminology/knowledge CDS stuff not related to an actual patient)
