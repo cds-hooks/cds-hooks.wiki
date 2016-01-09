@@ -8,7 +8,7 @@
 [[Security]]  
 
 ## Examples
-[[Example Invocation|Example]]
+[[Example Invocation|Example]]  
 [[Use Cases]]
 
 ## Get involved!
