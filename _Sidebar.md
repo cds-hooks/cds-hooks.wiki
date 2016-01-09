@@ -16,4 +16,4 @@
 
 ## Live Demo
 http://hooks.fhir.me/  
-Sample [[Patients to try|Demo-Patients]]  
+[[Sample patients to try|Demo-Patients]]  
