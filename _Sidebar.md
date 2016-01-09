@@ -9,7 +9,6 @@
 
 ## Examples
 [[Example Invocation|Example]]
-
 [[Use Cases]]
 
 ## Get involved!
