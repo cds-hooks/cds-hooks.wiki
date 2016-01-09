@@ -15,4 +15,5 @@
 [CDS Hooks Google Group](https://groups.google.com/forum/#!forum/cds-hooks)
 
 ## Live Demo
-http://hooks.fhir.me/
+http://hooks.fhir.me/  
+Sample [[Patients to try|Demo-Patients]]  
