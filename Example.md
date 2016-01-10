@@ -89,12 +89,21 @@ Content-Type: application/json
           "valueString": "Cost: $56"
         }, 
         {
-          "name": "source", 
-          "valueString": "CMS Public Use Files"
+          "name": "source",
+          "part": [
+            {
+              "name": "label", 
+              "valueString": "CMS Public Use Files"
+            },
+            {
+              "name": "url", 
+              "valueUri": "http://hooks.fhir.me/"
+            }
+          ]
         }, 
         {
           "name": "indicator", 
-          "valueString": "info"
+          "valueCode": "info"
         }
       ] 
     }
