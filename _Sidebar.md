@@ -2,8 +2,8 @@
 [[Intro to CDS Hooks|Home]]  
 
 ## Technical Details
-[[$cds-hook|CDS Hook Operation]]  
-[[$cds-hook-metadata|CDS Hook Metadata Operation]]  
+[[$cds-hook operation|CDS Hook Operation]]  
+[[$cds-hook-metadata operation|CDS Hook Metadata Operation]]  
 [[Activity Catalog|Activity]]  
 [[Prefetch Templates|Prefetch Template]]  
 [[Security]]  
