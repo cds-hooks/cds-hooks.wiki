@@ -12,7 +12,7 @@
 [[Use Cases]]
 
 ## Get involved!
-[CDS Hooks Google Group](https://groups.google.com/forum/#!forum/cds-hooks)
+[CDS Hooks Google Group](https://groups.google.com/forum/#!forum/cds-hooks)  
 [[Sprint Program]]
 
 ## Live Demo
