@@ -28,8 +28,6 @@
 
 ### Ways to help
 
- [ ] TODO create GH issues documenting each of these :-)
-
  1. [Write a set of test Cards](https://github.com/cds-hooks/cds-hooks-wiki/issues/1)
  2. [Write a tutorial](https://github.com/cds-hooks/cds-hooks-wiki/issues/2)
  3. [Write a preFetch Proxy](https://github.com/cds-hooks/cds-hooks-wiki/issues/3)
