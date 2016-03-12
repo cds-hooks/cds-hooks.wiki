@@ -3,7 +3,7 @@
 
 ## Technical Details
 [[CDS Hook Operation]] (`$cds-hook`)  
-[[CDS Hook Metadata Operation]](`$cds-hook-metadata`)  
+[[CDS Hook Metadata]](`$cds-hook-metadata`)  
 [[Activity Catalog|Activity]]  
 [[Prefetch Templates|Prefetch Template]]  
 [[Security]]  
