@@ -28,7 +28,7 @@
 
 ### Ways to help
 
- 1. [Write a set of test Cards](https://github.com/cds-hooks/cds-hooks-wiki/issues/1)
+ 1. [Write a service exposing test Cards](https://github.com/cds-hooks/cds-hooks-wiki/issues/1)
  2. [Write a tutorial](https://github.com/cds-hooks/cds-hooks-wiki/issues/2)
  3. [Write a preFetch Proxy](https://github.com/cds-hooks/cds-hooks-wiki/issues/3)
  4. Write a set of test hook *calls*
