@@ -13,6 +13,7 @@
 
 ## Get involved!
 [CDS Hooks Google Group](https://groups.google.com/forum/#!forum/cds-hooks)
+[[Sprint Program]]
 
 ## Live Demo
 http://hooks.fhir.me/  
