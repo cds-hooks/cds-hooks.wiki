@@ -64,3 +64,16 @@ and what it returns.)
   }
 }
 ```
+---
+
+### `discharge-view`
+
+**Purpose**: This activity is for interacting with systems and applications at the time of discharge of a patient from a hospital or at time of generation of an after visit summary. This could be used to retrieve education materials (e.g., related to problems, procedures, medications) to aid in transitions of care and to enable the patient to better care for themselves.
+
+**Contextual data**: Could be just about anything. Clinical might include MedicationOrders, Procedures, Conditions (problems). Could also be resources from other categories.
+```
+{
+  "name": "context",
+  "resource": {Example of contextual data}
+}
+```
