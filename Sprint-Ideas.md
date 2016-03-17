@@ -38,6 +38,8 @@
 
  * Build a ["preFetch proxy"](https://github.com/cds-hooks/cds-hooks-wiki/issues/3) to automatically produce preFetch data when unavailable from EHR
 
+ * Write a [CDS Service developer's tutorial](https://github.com/cds-hooks/cds-hooks-wiki/issues/2)
+
 #### EHR participants:
 
  * Build support for `preFetch` data ?
