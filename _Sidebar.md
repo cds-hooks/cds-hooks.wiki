@@ -14,7 +14,8 @@
 
 ## Get involved!
 [CDS Hooks Google Group](https://groups.google.com/forum/#!forum/cds-hooks)  
-[[Sprint Program]]
+[[Sprint Program]]  
+[[Sprint Ideas]]
 
 ## Live Demo
 http://hooks.fhir.me/  
