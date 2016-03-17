@@ -16,7 +16,7 @@
 
 3. Determine an approach to auth
 
- * CSD Service needs to authenticate the EHR --> OAuth interaction
+ * CDS Service needs to authenticate the EHR --> OAuth interaction
  * EHR needs to authenticate the service --> simple bearer tokens
 
 4. Identify high-value activities
