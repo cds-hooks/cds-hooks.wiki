@@ -9,17 +9,19 @@
 
 ### Technical Objectives
 
-1. Decide expectations for pre-fetch  
+1. Decide expectations for `preFetch` behavior
     --> possibly define an open-source gateway to smooth over the difference
 
-2. Determine an approach to publishing metadata (JSON Snippets)
+2. Determine an approach to publishing metadata ("JSON snippets")
 
-3. Determine an approach to auth
+3. Evaluate approaches to conveying inputs/outputs in "simple" (i.e. normal) JSON
+
+4. Determine an approach to security (authentication/authorization)
 
  * CDS Service needs to authenticate the EHR --> OAuth interaction
  * EHR needs to authenticate the service --> simple bearer tokens
 
-4. Identify high-value activities
+5. Identify high-value additions to the `activity` catalog
 
  * patient-discharge
  * patient-eligibility
@@ -28,12 +30,15 @@
 
 ### Ways to help
 
+##### Help build out core infrastructure
  1. [Write a service exposing Card fixtures for testing](https://github.com/cds-hooks/cds-hooks-wiki/issues/1)
  2. [Write a tutorial](https://github.com/cds-hooks/cds-hooks-wiki/issues/2)
  3. [Write a preFetch Proxy](https://github.com/cds-hooks/cds-hooks-wiki/issues/3)
  4. Write a set of test hook *calls*
- 5. Build your own services
- 6. Build your own EHR integration
+
+##### Build your own components:
+ 1. CDS services
+ 2. EHR support
 
 ### Pilot Opportunities
 
