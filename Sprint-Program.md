@@ -9,23 +9,18 @@
 
 ### Technical Objectives
 
-1. Decide expectations for `preFetch` behavior
+1. Decide [expectations for `preFetch` behavior](https://github.com/cds-hooks/cds-hooks-wiki/issues/9)
     --> possibly define an open-source gateway to smooth over the difference
 
-2. Determine an approach to publishing metadata ("JSON snippets")
+2. Determine an [approach to publishing metadata](https://github.com/cds-hooks/cds-hooks-wiki/issues/10) ("JSON snippets")
 
-3. Evaluate approaches to conveying inputs/outputs in "simple" (i.e. normal) JSON
+3. Evaluate approaches to conveying inputs/outputs in ["simple" (i.e. normal) JSON](https://github.com/cds-hooks/cds-hooks-wiki/issues/11)
 
-4. Determine an approach to security (authentication/authorization)
+4. Determine an [approach to security (authentication/authorization)](https://github.com/cds-hooks/cds-hooks-wiki/issues/12)
 
  * CDS Service needs to authenticate the EHR --> OAuth interaction
  * EHR needs to authenticate the service --> simple bearer tokens
 
-5. Identify high-value additions to the `activity` catalog
-
- * patient-discharge
- * patient-eligibility
- * ...
 
 
 ### Ways to help
