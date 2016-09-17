@@ -1,7 +1,7 @@
 ## Sample patients to try in our demo
 
 Complete list:
-http://hooks.fhir.me:9080/Patient
+http://hooks.smarthealthit.org:9080/Patient
 
 Examples: 
 
